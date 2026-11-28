@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Non-Obstetric Surgery in Pregnancy — Departmental Anesthesia Educational Reference (Version: 26 Nov 2026 • Next Review: 26 Nov 2027)</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --primary: #0f3d5e;
+      --primary-light: #e6f0f7;
+      --accent: #0d9488;
+      --accent-light: #e6f7f5;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --egypt-bg: #fffbeb;
+      --egypt-border: #f59e0b;
+      --opt-bg: #eff6ff;
+      --opt-border: #3b82f6;
+      --conflict-bg: #fdf4ff;
+      --conflict-border: #a21caf;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      font-size: 14.5px;
+      padding-bottom: 54px;
+      overflow-x: hidden;
+    }
+
+    /* Compact Sticky Top Header (~46px) */
+    .sticky-mini-bar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      min-height: 46px;
+      background: var(--primary);
+      color: #ffffff;
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 2px 8px rgba(15, 61, 94, 0.25);
+    }
+
+    .mini-title {
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      flex-shrink: 0;
+    }
+
+    .mini-summary {
+      font-size: 11.5px;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      min-width: 0;
+      flex: 1;
+      text-align: center;
+    }
+
+    .toggle-drawer-btn {
+      background: #ffffff;
+      color: var(--primary);
+      border: none;
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      min-height: 32px;
+    }
+
+    /* Collapsible Control Drawer (Static Flow for Unobstructed Mobile Scroll) */
+    .control-drawer {
+      background: #ffffff;
+      border-bottom: 2px solid var(--border);
+      padding: 14px 16px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .control-drawer.collapsed { display: none; }
+
+    .control-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .ctrl-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+
+    .ctrl-box label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .slider-row input[type="number"] {
+      width: 66px;
+      padding: 4px 6px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-weight: 700;
+      text-align: center;
+      min-height: 34px;
+    }
+
+    select {
+      width: 100%;
+      padding: 7px 9px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      background: #ffffff;
+      color: var(--text);
+      min-height: 36px;
+    }
+
+    .mode-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      margin-top: 4px;
+    }
+
+    .mode-btn {
+      padding: 6px 4px;
+      font-size: 11px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #ffffff;
+      color: var(--text);
+      cursor: pointer;
+      text-align: center;
+      min-height: 34px;
+    }
+
+    .mode-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .anthro-bar {
+      max-width: 1200px;
+      margin: 10px auto 0;
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+      border-radius: 7px;
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #0369a1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .status-strip {
+      max-width: 1200px;
+      margin: 9px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+    }
+
+    .pill-info { background: var(--primary-light); color: var(--primary); border-color: #bae6fd; }
+    .pill-ok { background: var(--success-bg); color: var(--success); border-color: #86efac; }
+    .pill-warn { background: var(--warn-bg); color: var(--warn); border-color: #fcd34d; }
+    .pill-danger { background: var(--danger-bg); color: var(--danger); border-color: #fca5a5; }
+
+    .action-row {
+      max-width: 1200px;
+      margin: 10px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .btn {
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      min-height: 36px;
+    }
+
+    .btn-teal { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-outline { background: #ffffff; color: var(--primary); }
+    .btn-done { background: var(--primary); color: #ffffff; border-color: var(--primary); }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 14px auto 0;
+      padding: 0 12px;
+    }
+
+    /* Prominent Educational Governance Banner */
+    .gov-banner {
+      background: #fff5f5;
+      border: 2px solid #dc2626;
+      border-radius: 10px;
+      padding: 13px 16px;
+      margin-bottom: 16px;
+    }
+
+    .gov-banner h1 {
+      color: #991b1b;
+      font-size: 15.5px;
+      margin-bottom: 4px;
+    }
+
+    .gov-banner .meta-line {
+      font-size: 12px;
+      font-weight: 700;
+      color: #b91c1c;
+      margin-bottom: 6px;
+    }
+
+    .gov-banner p {
+      font-size: 13px;
+      color: #7f1d1d;
+      margin-bottom: 8px;
+    }
+
+    .tier-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* Evidence Tier Badges */
+    .badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 4px;
+      letter-spacing: 0.2px;
+      vertical-align: middle;
+      margin-left: 3px;
+    }
+
+    .b-guide { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
+    .b-uptodate { background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc; }
+    .b-cons { background: #e0e7ff; color: #3730a3; border: 1px solid #a5b4fc; }
+    .b-fda { background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; }
+    .b-unsourced { background: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 16px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+      overflow: hidden;
+    }
+
+    .card-header {
+      background: linear-gradient(90deg, var(--primary) 0%, #164e78 100%);
+      color: #ffffff;
+      padding: 11px 16px;
+      font-weight: 700;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .card-body { padding: 14px 16px; }
+
+    /* Dual Resource Columns */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .dual-grid.single-col { grid-template-columns: 1fr; }
+
+    .res-box {
+      border-radius: 8px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+    }
+
+    .res-egypt { background: var(--egypt-bg); border-color: var(--egypt-border); }
+    .res-opt { background: var(--opt-bg); border-color: var(--opt-border); }
+
+    .res-title {
+      font-weight: 800;
+      font-size: 13px;
+      margin-bottom: 8px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      text-transform: uppercase;
+    }
+
+    .res-egypt .res-title { color: #92400e; }
+    .res-opt .res-title { color: #1d4ed8; }
+
+    /* Conflict Comparison Boxes */
+    .conflict-box {
+      background: var(--conflict-bg);
+      border: 1.5px solid var(--conflict-border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      margin: 10px 0;
+    }
+
+    .conflict-title {
+      font-weight: 800;
+      font-size: 13px;
+      color: #86198f;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .conflict-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .conflict-col {
+      background: #ffffff;
+      border: 1px solid #f0abfc;
+      border-radius: 6px;
+      padding: 8px 10px;
+      font-size: 13px;
+    }
+
+    ul.clean-list { padding-left: 18px; }
+    ul.clean-list li { margin-bottom: 6px; }
+
+    /* Sub-sections & Callouts */
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 10px;
+    }
+
+    .callout-warn { border-left-color: #d97706; background: #fffbeb; }
+    .callout-danger { border-left-color: #dc2626; background: #fef2f2; }
+    .callout-teal { border-left-color: #0d9488; background: #f0fdfa; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; margin-top: 8px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    tr:nth-child(even) td { background: #fafbfc; }
+
+    /* Checklist & GAP Grid */
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 10px;
+      margin: 10px 0;
+    }
+
+    .sub-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #f8fafc;
+    }
+
+    .sub-card h4 {
+      font-size: 13px;
+      color: var(--primary);
+      margin-bottom: 7px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+
+    .chk-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 12.5px;
+      margin-bottom: 6px;
+      cursor: pointer;
+    }
+
+    .chk-item input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .disp-banner {
+      padding: 11px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13.5px;
+      margin-bottom: 10px;
+      border: 1.5px solid;
+    }
+
+    /* Calc Grid */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 10px;
+    }
+
+    .calc-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: #f8fafc;
+    }
+
+    .calc-item h4 { font-size: 13px; color: var(--primary); margin-bottom: 4px; }
+    .calc-val { font-size: 14px; font-weight: 800; color: var(--accent); margin-bottom: 4px; }
+    .calc-note { font-size: 12px; color: var(--muted); }
+
+    /* Search Input */
+    .search-box {
+      width: 100%;
+      padding: 8px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 7px;
+      font-size: 13.5px;
+      margin-bottom: 8px;
+      min-height: 38px;
+    }
+
+    /* Bibliography */
+    ol.bib-list {
+      padding-left: 22px;
+      font-size: 12.5px;
+      color: var(--text);
+    }
+
+    ol.bib-list li {
+      margin-bottom: 6px;
+      word-break: break-word;
+    }
+
+    ol.bib-list a {
+      color: #0369a1;
+      text-decoration: underline;
+    }
+
+    /* Non-Blocking Toast */
+    .toast {
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      z-index: 2000;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.2s ease;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 820px) {
+      .dual-grid, .conflict-cols { grid-template-columns: 1fr; }
+      .mini-title { max-width: 140px; }
+    }
+
+    @media print {
+      .sticky-mini-bar, .control-drawer, .search-box, .btn, .toast { display: none !important; }
+      .card { break-inside: avoid; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Compact Sticky Top Header (~46px) -->
+  <div class="sticky-mini-bar">
+    <div class="mini-title">Pregnancy Anesthesia Reference</div>
+    <div class="mini-summary" id="miniSummary">26w (2nd Tri) &bull; TBW 75 kg &bull; 163 cm &bull; Grp 1 &bull; Side-by-Side</div>
+    <button type="button" class="toggle-drawer-btn" id="drawerToggleBtn" onclick="toggleDrawer()">Collapse &#9650;</button>
+  </div>
+
+  <!-- Collapsible Patient & Setting Control Drawer -->
+  <div class="control-drawer" id="controlDrawer">
+    <div class="control-grid">
+      <div class="ctrl-box">
+        <label for="gaNum"><span>Gestational Age</span><span id="gaLabel">26w (2nd Tri)</span></label>
+        <div class="slider-row">
+          <input type="range" id="gaRange" min="4" max="42" value="26" oninput="syncInputs('ga', this.value)" />
+          <input type="number" id="gaNum" min="4" max="42" value="26" oninput="syncInputs('ga', this.value)" />
+        </div>
+      </div>
+
+      <div class="ctrl-box">
+        <label for="wtNum"><span>Actual / Total Body Weight (TBW)</span><span id="wtLabel">75 kg</span></label>
+        <div class="slider-row">
+          <input type="range" id="wtRange" min="40" max="185" value="75" oninput="syncInputs('wt', this.value)" />
+          <input type="number" id="wtNum" min="40" max="185" value="75" oninput="syncInputs('wt', this.value)" />
+        </div>
+      </div>
+
+      <div class="ctrl-box">
+        <label for="htNum"><span>Maternal Height</span><span id="htLabel">163 cm</span></label>
+        <div class="slider-row">
+          <input type="range" id="htRange" min="140" max="195" value="163" oninput="syncInputs('ht', this.value)" />
+          <input type="number" id="htNum" min="140" max="195" value="163" oninput="syncInputs('ht', this.value)" />
+        </div>
+      </div>
+
+      <div class="ctrl-box">
+        <label for="urgencySelect"><span>Surgical Urgency</span></label>
+        <select id="urgencySelect" onchange="updateAll()">
+          <option value="urgent">Urgent / Non-Deferrable (Proceed Any Trimester)</option>
+          <option value="emergency">Emergent / Life- or Limb-Threatening (Immediate)</option>
+          <option value="semi">Semi-Elective / Cannot Wait Until Term (Prefer 2nd Tri)</option>
+          <option value="elective">Purely Elective (Postpone Until Postpartum)</option>
+        </select>
+      </div>
+
+      <div class="ctrl-box">
+        <label for="specSelect"><span>Consolidated Surgical Group (6)</span></label>
+        <select id="specSelect" onchange="updateAll()">
+          <option value="grp1">1. Abdominopelvic, Laparoscopic &amp; Urologic</option>
+          <option value="grp2">2. Orthopedic, Trauma &amp; Ophthalmic / Surface</option>
+          <option value="grp3">3. Oncology / Cancer Surgery (ESGO/INCIP &amp; ASCO)</option>
+          <option value="grp4">4. Neurosurgery (Cranial &amp; Spine)</option>
+          <option value="grp5">5. Cardiac Surgery (CPB / Off-Pump)</option>
+          <option value="grp6">6. ENT &amp; Shared Airway Surgery</option>
+        </select>
+      </div>
+
+      <div class="ctrl-box">
+        <label><span>Resource Setting Mode</span></label>
+        <div class="mode-pills">
+          <button type="button" class="mode-btn active" id="modeBoth" onclick="setMode('both')">Side-by-Side</button>
+          <button type="button" class="mode-btn" id="modeEgypt" onclick="setMode('egypt')">Egypt Reality</button>
+          <button type="button" class="mode-btn" id="modeOpt" onclick="setMode('opt')">Optimal-Resource</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Anthropometric Readout -->
+    <div class="anthro-bar" id="anthroBar"></div>
+
+    <!-- Dynamic Gestational & Safety Status Pills -->
+    <div class="status-strip" id="statusStrip"></div>
+
+    <div class="action-row">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-teal" onclick="copyHandover()">Copy Handover Note</button>
+        <button type="button" class="btn btn-outline" onclick="window.print()">Print Reference</button>
+      </div>
+      <button type="button" class="btn btn-done" onclick="toggleDrawer()">Done / Collapse Controls &#9650;</button>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- Governance & Academic Disclaimer Banner -->
+    <div class="gov-banner">
+      <h1>Non-Obstetric Surgery in Pregnancy — Departmental Anesthesia Educational Reference</h1>
+      <div class="meta-line">Version: 26 Nov 2026 &bull; Next Scheduled Review: 26 Nov 2027 &bull; Academic &amp; Departmental Teaching Reference</div>
+      <p>
+        <strong>EDUCATIONAL &amp; ACADEMIC REFERENCE AID ONLY — NOT A VALIDATED CLINICAL DECISION SUPPORT SYSTEM OR LOCAL PROTOCOL.</strong>
+        UpToDate-tagged lines reflect commercial secondary author/editorial practice (<em>"our practice"</em>), not formal society guidelines. Where society guidelines disagree, both sources are displayed side-by-side rather than merged. Items lacking a verified society guideline source are explicitly labeled <code>[EXPERT OPINION / UNSOURCED]</code> or <code>[FDA LABEL MAXIMUM — Not a safe-dose guarantee, not pregnancy-specific]</code>. Review Cardiac (Group 5) and Preterm Labor rows with an obstetric or cardiac anesthesiologist before bedside application.
+      </p>
+      <div class="tier-legend">
+        <span class="badge b-guide">[GUIDELINE]</span>
+        <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source]</span>
+        <span class="badge b-cons">[CLINICAL PRACTICE / CONSENSUS]</span>
+        <span class="badge b-fda">[FDA LABEL MAXIMUM — Not a safe-dose guarantee, not pregnancy-specific]</span>
+        <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>
+      </div>
+    </div>
+
+    <!-- CARD 1: Timing, Multidisciplinary Planning & Preoperative Optimization -->
+    <div class="card">
+      <div class="card-header">
+        <span>1. Surgical Timing, Multidisciplinary Planning &amp; Preoperative Optimization</span>
+        <span style="font-size:12px; opacity:0.9;">ACOG CO 775 (Interim-Updated 7 Aug 2026) &bull; RCOG Sept 2026 &bull; UpToDate 2026</span>
+      </div>
+      <div class="card-body">
+        <div id="timingBox"></div>
+
+        <div style="margin-top:10px;" class="callout">
+          <strong>Multidisciplinary Consultation &amp; Fetal Monitoring Plan</strong>
+          <span class="badge b-guide">[GUIDELINE — ACOG CO 775 (2019, interim-updated 7 Aug 2026)]</span>
+          <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Apr/Oct 2026]</span>
+          <ul class="clean-list" style="margin-top:6px;" id="fhrPlanList"></ul>
+        </div>
+
+        <div class="dual-grid" id="card1Dual">
+          <div class="res-box res-egypt" data-mode="egypt">
+            <div class="res-title">Egypt Reality (Available Resources)</div>
+            <ul class="clean-list">
+              <li><strong>Fasting</strong> <span class="badge b-guide">[GUIDELINE — ASA 2017/2023]</span>: 2h clear liquids, 6h light meal, 8h fatty/fried food.</li>
+              <li><strong>Aspiration Prophylaxis:</strong> <strong>Famotidine 20 mg IV/PO</strong> 30–45 min pre-op + <strong>30 mL Sodium Citrate</strong> en route to OR for higher-risk patients (&gt;18–20w, GERD, preoperative nausea, inadequate fasting) <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>. Optional Metoclopramide 10 mg IV <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>. <em>Ranitidine products were withdrawn (FDA request, April 2020)</em> <span class="badge b-guide">[GUIDELINE — FDA Apr 2020]</span>.</li>
+              <li><strong>VTE Prophylaxis</strong> <span class="badge b-guide">[GUIDELINE — RCOG GTG 37a Interim Position Statement, Sept 2026; full guideline update in progress]</span>: Graduated compression stockings + early mobilization; weight-adjusted <strong>Enoxaparin</strong> (<span id="enoxEgypt">40 mg SC once daily</span>; Dalteparin and Tinzaparin weight-based equivalents are also in the RCOG table). <em>Surgery is scored as a transient risk factor in the revised RCOG risk assessment.</em></li>
+              <li><strong>Pre-Op Labs</strong> <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Apr 1, 2026]</span>: Selective testing based on comorbidities/surgery (physiologic anemia ~10.5–11 g/dL); routine extra labs not indicated in uncomplicated pregnancy.</li>
+            </ul>
+          </div>
+          <div class="res-box res-opt" data-mode="opt">
+            <div class="res-title">Optimal-Resource Setting</div>
+            <ul class="clean-list">
+              <li><strong>Fasting &amp; Gastric POCUS</strong> <span class="badge b-guide">[GUIDELINE — ASA 2023]</span> <span class="badge b-cons">[CLINICAL PRACTICE / CONSENSUS]</span>: Carbohydrate-containing clear drink up to 2h pre-op if healthy &amp; not in labor; antral gastric ultrasound if fasting status is uncertain.</li>
+              <li><strong>Aspiration Prophylaxis:</strong> <strong>Famotidine 20 mg IV</strong> (30–45 min pre-op) + <strong>30 mL Sodium Citrate</strong> en route to OR <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>; upper-limb IV catheter placed above diaphragm.</li>
+              <li><strong>VTE Prophylaxis</strong> <span class="badge b-guide">[GUIDELINE — RCOG GTG 37a Interim Position Statement, Sept 2026; full guideline update in progress]</span>: Sequential pneumatic compression devices (IPC) + weight-stratified <strong>Enoxaparin</strong> (<span id="enoxOpt">40 mg SC once daily</span>; Dalteparin/Tinzaparin equivalents in RCOG table).
+                <br>&bull; <em>BMI &ge;50 kg/m&sup2;:</em> offer LMWH throughout pregnancy and for 6 weeks postpartum.
+                <br>&bull; <em>Hyperemesis or any hospital admission with immobility:</em> LMWH for the duration of admission plus 1 week.
+                <br>&bull; <em>Surgery:</em> scored as a transient risk factor in the revised RCOG risk score.
+                <br>&bull; Anti-Xa monitoring thresholds (&lt;50 kg, &gt;90–100 kg, CrCl &lt;30 mL/min) <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>.
+              </li>
+              <li><strong>Pre-Op Optimization</strong> <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Apr 1, 2026]</span>: Obstetrician with cesarean privileges + Neonatology consult, written consent for emergency cesarean if viable, and type &amp; screen/TEG if major blood loss expected.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2: Maternal-Fetal Physiology, Airway & Context-Specific Vasopressors/Epinephrine -->
+    <div class="card">
+      <div class="card-header">
+        <span>2. Maternal-Fetal Physiology, Airway &amp; Context-Specific Vasoactive Drugs</span>
+        <span style="font-size:12px; opacity:0.9;">OAA/DAS 2015 &bull; ASCIA / OAA 2024 &bull; AHA 2025 &bull; UpToDate Oct 28, 2026</span>
+      </div>
+      <div class="card-body">
+
+        <!-- CONFLICT BOX 1: Left Uterine Displacement -->
+        <div class="conflict-box">
+          <div class="conflict-title">Source Comparison — Left Uterine Displacement (LUD) Threshold &amp; Angle</div>
+          <div class="conflict-cols">
+            <div class="conflict-col">
+              <strong>ESGO/INCIP 2025 Pocket Guideline (Surgery):</strong><br>
+              At least <strong>15&deg; left lateral tilt</strong> after <strong>20 weeks</strong> gestation (and after <strong>16 weeks</strong> for twin pregnancies) <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025]</span>.
+            </div>
+            <div class="conflict-col">
+              <strong>UpToDate (Apr 1 &amp; Oct 28, 2026):</strong><br>
+              Position with <strong>15&deg;–30&deg; left uterine displacement</strong> (right hip wedge 4–6 inches, table tilt, or manual displacement) starting at <strong>18–20 weeks</strong> <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source]</span>.
+            </div>
+          </div>
+        </div>
+
+        <div class="callout callout-teal">
+          <strong>Core Intraoperative Homeostasis Targets:</strong>
+          <ul class="clean-list" style="margin-top:6px;">
+            <li><strong>Blood Pressure &amp; Fluid Preload:</strong> Uterine blood flow is non-autoregulated; maintain <strong>maternal MAP and SBP within &plusmn;10% of baseline</strong> <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>. Pre-warmed isotonic crystalloid preload 500–1,000 mL <span class="badge b-uptodate">[UPTODATE / EXPERT OPINION]</span>.</li>
+            <li><strong>Ventilation &amp; Volatile Agents:</strong> Maintain <strong>EtCO<sub>2</sub> 30–32 mmHg</strong> (matching pregnancy baseline PaCO<sub>2</sub> 28–32 mmHg) <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>. Volatile MAC is lowered <strong>30–40%</strong> and reduces uterine tone; UpToDate authors typically avoid <strong>N<sub>2</sub>O</strong> in the first trimester (commercial secondary practice, not a society rule) and use processed EEG <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>.</li>
+            <li><strong>Sugammadex &amp; Reversal:</strong> Sugammadex is not FDA-approved in pregnancy; <strong>SOAP (2019, current)</strong> advises avoiding in early pregnancy and avoiding/using cautiously near term or if delivery is possible (<em>note: APSF 2025 letters dispute the SOAP 2019 statement, though SOAP remains current</em>) <span class="badge b-cons">[CLINICAL PRACTICE / CONSENSUS — SOAP 2019]</span>. Pair <strong>Neostigmine (0.03–0.07 mg/kg, max 5 mg)</strong> with <strong>Atropine (~15 mcg/kg; 10–15 mcg/kg per UpToDate)</strong> rather than glycopyrrolate <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Oct 28, 2026]</span>.</li>
+          </ul>
+        </div>
+
+        <div class="dual-grid" id="card2Dual">
+          <div class="res-box res-egypt" data-mode="egypt">
+            <div class="res-title">Airway Management — Egypt Reality</div>
+            <ul class="clean-list">
+              <li><strong>Preoxygenation &amp; Ramped Position:</strong> 100% O<sub>2</sub> preoxygenation with apneic oxygenation strategy <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>; ramped position (EAM aligned with sternal notch) <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>.</li>
+              <li><strong>Device &amp; Tube Sizing:</strong> 2nd-gen SGA (<span id="sgdEgypt">Size 4</span>) acceptable &lt;18–20 weeks if appropriate; &ge;18–20 weeks perform RSII with tracheal intubation using a smaller cuffed ETT <strong>6.0–6.5 mm ID</strong> <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>.</li>
+              <li><strong>Induction &amp; Laryngoscopy:</strong> Upper-limb IV above diaphragm; <strong>Propofol 2 mg/kg</strong> (LBW in obesity) and <strong>Succinylcholine 1–1.5 mg/kg TBW</strong> (UpToDate prefers succinylcholine over rocuronium due to sugammadex avoidance) <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>; Rocuronium 0.6–1.2 mg/kg IBW alternative <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>. Video laryngoscopy, &le;2 attempts, 2nd-gen SGA rescue, FONA kit <span class="badge b-guide">[GUIDELINE — OAA/DAS 2015 obstetric airway guideline, applied here to non-obstetric surgery; see also DAS 2025 adult guideline &amp; AIDAA 2025]</span>.</li>
+            </ul>
+          </div>
+          <div class="res-box res-opt" data-mode="opt">
+            <div class="res-title">Optimal-Resource Setting — Airway &amp; LAST</div>
+            <ul class="clean-list">
+              <li><strong>Preoxygenation + Apneic Oxygenation:</strong> 100% FiO<sub>2</sub> tight-seal mask + <strong>apneic oxygenation strategy</strong> (HFNC / nasal cannula) during laryngoscopy <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>.</li>
+              <li><strong>First-Pass Videolaryngoscopy &amp; Sizing:</strong> Videolaryngoscopy selected for edematous/friable airway tissue + bougie ready; smaller cuffed ETT <strong>6.0–6.5 mm ID</strong> <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span> <span class="badge b-guide">[GUIDELINE — OAA/DAS 2015]</span>.</li>
+              <li><strong>Quantitative NMT &amp; LAST Rescue Kit:</strong> Peripheral nerve stimulator / quantitative acceleromyography (essential if on MgSO<sub>4</sub>) + processed EEG <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>. Keep <strong>20% Intralipid</strong> (1.5 mL/kg bolus if &le;70 kg, or fixed 100 mL bolus if &gt;70 kg; max 12 mL/kg total) immediately available <span class="badge b-guide">[GUIDELINE — ASRA LAST 2020]</span>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h4 style="margin-top:14px; color:var(--primary); font-size:14px;">Vasopressors &amp; Context-Specific Epinephrine Protocol <span class="badge b-uptodate">[UPTODATE Table 2]</span> <span class="badge b-guide">[ASRA 2020 / ASCIA / OAA 2024 / AHA 2025]</span></h4>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Agent &amp; Clinical Context</th>
+                <th>Verified Dosing &amp; Administration</th>
+                <th>Source &amp; Pregnancy Considerations</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Phenylephrine</strong><br><small>(&alpha;<sub>1</sub>-agonist)</small></td>
+                <td>Bolus: <strong>50–100 mcg IV</strong><br>Infusion: <strong>10–100 mcg/min</strong> (0.1–1 mcg/kg/min)</td>
+                <td>First-line vasopressor when maternal HR is normal or elevated <span class="badge b-uptodate">[UPTODATE — Oct 2026 Table 2]</span>. Preserves fetal acid-base better than ephedrine <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Ephedrine</strong><br><small>(&alpha;<sub>1</sub>, &beta;<sub>1</sub>, &beta;<sub>2</sub>-agonist)</small></td>
+                <td>Bolus: <strong>5–10 mg IV</strong><br>Infusion: N/A (tachyphylaxis)</td>
+                <td>Safe and effective bolus option, especially when hypotension is accompanied by bradycardia <span class="badge b-uptodate">[UPTODATE — Oct 2026 Table 2]</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Norepinephrine</strong><br><small>(&alpha;<sub>1</sub> &gt; &beta;-agonist)</small></td>
+                <td>Bolus: <strong>4–8 mcg IV</strong><br>Infusion: <strong>1–20 mcg/min</strong> (0.01–0.3 mcg/kg/min)</td>
+                <td>First-line agent during noncardiac shock/sepsis and post-CPB vasoplegia; avoid peripheral extravasation <span class="badge b-uptodate">[UPTODATE — Oct 2026 Table 2]</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Epinephrine — LAST Rescue</strong><br><small>(Local Anesthetic Systemic Toxicity)</small></td>
+                <td><strong>Start &lt;1 mcg/kg IV</strong> (smaller than standard arrest dose; <strong>NO routine 1 mg bolus</strong>)</td>
+                <td>Use smaller-than-normal epinephrine doses (&lt;1 mcg/kg) during LAST resuscitation; avoid vasopressin, calcium channel blockers, and beta-blockers <span class="badge b-guide">[GUIDELINE — ASRA LAST 2020]</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Epinephrine — Anaphylaxis in Pregnancy</strong></td>
+                <td><strong>500 mcg (0.5 mg) IM</strong>, repeat every <strong>5 min</strong>; IV bolus/infusion by specialists only</td>
+                <td><strong>Do NOT withhold epinephrine in pregnancy</strong> for fear of reduced placental perfusion <span class="badge b-guide">[GUIDELINE — ASCIA Pregnancy Guidelines; OAA Feb 2024 QRH]</span>. (Refractory infusion rates: see Evidence GAP Box).</td>
+              </tr>
+              <tr>
+                <td><strong>Epinephrine — Maternal Cardiac Arrest</strong></td>
+                <td><strong>1 mg IV every 3–5 min</strong> + continuous manual LUD</td>
+                <td>No pregnancy-specific dose; use standard adult ACLS dose and maintain continuous left uterine displacement <span class="badge b-guide">[GUIDELINE — AHA 2025 Adult ALS]</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Dobutamine</strong><br><small>(&beta;<sub>1</sub> &gt; &beta;<sub>2</sub>-agonist)</small></td>
+                <td>Bolus: <strong>None</strong><br>Infusion: <strong>2–20 mcg/kg/min</strong></td>
+                <td>Inotrope for low cardiac output; &beta;<sub>2</sub> vasodilation may require concurrent Norepinephrine <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED — Drug Monograph]</span>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3: 6 Consolidated Surgical Groups -->
+    <div class="card">
+      <div class="card-header">
+        <span>3. Specialty Protocol &amp; Regional Anesthesia (6 Consolidated Groups)</span>
+        <span id="specHeaderBadge" style="font-size:12px; background:rgba(255,255,255,0.2); padding:2px 8px; border-radius:4px;">Group 1 Active</span>
+      </div>
+      <div class="card-body" id="specCardBody"></div>
+    </div>
+
+    <!-- CARD 4: High-Yield Clinical Pearls, NSAID Conflict & Documented Evidence GAPs -->
+    <div class="card">
+      <div class="card-header">
+        <span>4. Clinical Pearls, NSAID/Indomethacin Conflict &amp; Documented Evidence GAPs</span>
+        <span style="font-size:12px; opacity:0.9;">FDA Sept 2022 vs. UpToDate Oct 2026 &bull; 6 Evidence GAPs</span>
+      </div>
+      <div class="card-body">
+
+        <!-- CONFLICT BOX 2: NSAIDs & Indomethacin at 30-31 Weeks -->
+        <div class="conflict-box">
+          <div class="conflict-title">Source Comparison — NSAIDs &amp; Indomethacin at 30–31 Weeks Gestation</div>
+          <div class="conflict-cols">
+            <div class="conflict-col">
+              <strong>FDA Drug Safety Communication (Oct 2020, updated 1 Sept 2022):</strong><br>
+              Limit NSAID use between <strong>20–30 weeks</strong> (fetal renal dysfunction/oligohydramnios; ultrasound amniotic fluid if &gt;48h). <strong>Avoid NSAIDs at &ge;30 weeks</strong> due to premature closure of the fetal ductus arteriosus <span class="badge b-guide">[GUIDELINE — FDA Sept 2022]</span>.
+            </div>
+            <div class="conflict-col">
+              <strong>UpToDate (Apr 1 &amp; Oct 28, 2026):</strong><br>
+              Notes NSAIDs are generally avoided after <strong>20 weeks</strong> (and ductus concern after 32 weeks in Apr 2026 text), but states a <strong>short course (48 h) of Indomethacin may be considered &lt;32 weeks</strong> for dual postoperative analgesia and tocolysis after uterus-irritating surgery <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source]</span>.
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-cards">
+          <div class="sub-card">
+            <h4>Corpus Luteum Resection <span class="badge b-uptodate">[UPTODATE]</span> <span class="badge b-guide">[ESGO/INCIP 2025]</span></h4>
+            <p style="font-size:12.5px;">For surgery that removes or disrupts the corpus luteum before 7–9 weeks, administer <strong>vaginal progesterone 100 mg every 12 hours</strong> until 10–12 weeks gestation <span class="badge b-uptodate">[UPTODATE — Apr 1, 2026]</span> (ESGO/INCIP 2025: if ovary with corpus luteum removed before 10–12 weeks, Grade A <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025]</span>).</p>
+          </div>
+          <div class="sub-card">
+            <h4>Volatile Relaxation vs. Emergency Delivery <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span></h4>
+            <p style="font-size:12.5px;">Sevoflurane/isoflurane/desflurane reduce uterine tone (helpful during abdominal surgery). However, if emergency cesarean delivery occurs intraoperatively, <strong>stop volatile agents immediately, switch to Propofol TIVA, and increase uterotonics</strong> to prevent uterine atony.</p>
+          </div>
+          <div class="sub-card">
+            <h4>LAST Cardiotoxicity &amp; Adult Label Ceilings <span class="badge b-uptodate">[UPTODATE]</span> <span class="badge b-fda">[FDA LABELS]</span></h4>
+            <p style="font-size:12.5px;">Pregnancy lowers the LAST threshold (reduced &alpha;<sub>1</sub>-acid glycoprotein) <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>. <strong>None of the mg/kg or mg LA maximums are pregnancy-specific</strong>—they are FDA label maximums for healthy adults and are not safe-dose guarantees <span class="badge b-fda">[FDA LABEL MAXIMUM]</span>.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-danger" style="margin-top:12px;">
+          <strong>Documented Evidence GAPs &amp; Off-Label Protocols (No Formal Guideline Recommendation Found):</strong>
+          <ol class="clean-list" style="margin-top:6px; font-size:12.5px;">
+            <li><strong>Epinephrine Infusion Rates in Pregnancy:</strong> No verified pregnancy-specific infusion rate found for refractory shock in pregnancy, and refractory anaphylaxis infusion rates were cut off in the source text <span class="badge b-unsourced">[EVIDENCE GAP — Specialist Titration Only]</span>.</li>
+            <li><strong>Pregnancy-Specific Local Anesthetic Dose Tables:</strong> ASRA LAST 2020 provides lipid resuscitation dosing only (no maximum mg/kg dose table); FDA lidocaine/bupivacaine limits reflect healthy adult product labels <span class="badge b-unsourced">[EVIDENCE GAP]</span>.</li>
+            <li><strong>Cardiopulmonary Bypass (CPB) Numeric Targets in Pregnancy:</strong> Normothermic CPB (&gt;35&deg;C), pump flow &ge;2.5 L/min/m&sup2;, MAP 70–75 mmHg, and pulsatile flow lack a formal society guideline source (ESC 2025 notes only that hypothermic distal circulatory arrest increases fetal mortality) <span class="badge b-unsourced">[EVIDENCE GAP — Expert Opinion]</span>.</li>
+            <li><strong>Off-Label Levosimendan Rescue Protocol in Pregnancy:</strong> Omitting the 6–12 mcg/kg loading bolus, infusing 0.05–0.2 mcg/kg/min in D5W with concurrent Norepinephrine, and monitoring for prolonged active metabolite <strong>OR-1896 (t&frac12; 70–80 h, persisting 7–10 days)</strong> is off-label drug monograph / expert practice with no guideline source <span class="badge b-unsourced">[OFF-LABEL / EVIDENCE GAP]</span>.</li>
+            <li><strong>Specialty-Specific Numeric Thresholds:</strong> Ophthalmic 2.5% phenylephrine / 2–3 min punctal occlusion, orthopedic tourniquet stagger / BCIS, urologic 7.5–10 mg spinal / irrigation pressure, neurosurgical MAP 75–85 mmHg / mannitol 0.25–0.5 g/kg, ENT laser FiO<sub>2</sub> &le;30%, and 25–30% neuraxial dose reduction lack guideline citations <span class="badge b-unsourced">[EVIDENCE GAP — Expert Opinion]</span>.</li>
+            <li><strong>High-Acuity / ICU Admission Trigger Criteria:</strong> No validated numeric ICU admission score exists for pregnant non-obstetric surgical patients; postoperative location depends on patient complexity and unit resources <span class="badge b-uptodate">[UPTODATE — Apr 1, 2026]</span> <span class="badge b-unsourced">[EVIDENCE GAP]</span>.</li>
+          </ol>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CARD 5: Searchable Placental Transfer & Perinatal Pharmacology Matrix -->
+    <div class="card">
+      <div class="card-header">
+        <span>5. Placental Drug Transfer &amp; Perinatal Pharmacology Matrix</span>
+        <span style="font-size:12px; opacity:0.9;">FDA Labels &bull; ESGO/INCIP 2025 &bull; ASCO 2025 &bull; UpToDate Oct 2026 (18 Entries)</span>
+      </div>
+      <div class="card-body">
+        <input type="text" class="search-box" id="drugSearch" placeholder="Filter medications by name, class, or safety note (e.g., Bupivacaine, Lidocaine, NSAIDs, Sugammadex, Tc-99m, Epinephrine)..." onkeyup="filterDrugs()" />
+        <div class="table-wrap">
+          <table id="drugTable">
+            <thead>
+              <tr>
+                <th>Medication / Class</th>
+                <th>Placental Transfer</th>
+                <th>Evidence Tier</th>
+                <th>Maternal-Fetal Clinical Guidance</th>
+              </tr>
+            </thead>
+            <tbody id="drugTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6: Preterm Labor, Corticosteroids, MgSO4 & Resuscitation -->
+    <div class="card">
+      <div class="card-header">
+        <span>6. Preterm Labor, Corticosteroids, MgSO<sub>4</sub> &amp; Maternal/Neonatal Resuscitation</span>
+        <span style="font-size:12px; opacity:0.9;">NICE NG25 (2022) &bull; ACOG CO 713 / 455 / PB 171 &bull; AHA/AAP 2025</span>
+      </div>
+      <div class="card-body">
+
+        <!-- CONFLICT BOX 3: MgSO4 Neuroprotection -->
+        <div class="conflict-box">
+          <div class="conflict-title">Source Comparison — Magnesium Sulfate (MgSO<sub>4</sub>) for Fetal Neuroprotection</div>
+          <div class="conflict-cols">
+            <div class="conflict-col">
+              <strong>NICE Guideline NG25 (Section 1.10, updated 10 June 2022):</strong><br>
+              <strong>4 g IV bolus over 15 min, then 1 g/h</strong> until birth or for 24 h. Offer at <strong>24+0–29+6 weeks</strong>, consider at <strong>30+0–33+6 weeks</strong>, discuss at <strong>23 weeks</strong>; monitor for Mg toxicity at least every 4 h <span class="badge b-guide">[GUIDELINE — NICE NG25 2022]</span>.
+            </div>
+            <div class="conflict-col">
+              <strong>UpToDate (Oct 28, 2026) &amp; ACOG CO 455 (Reaffirmed 2026):</strong><br>
+              <strong>UpToDate:</strong> <strong>4–6 g IV over 20 min, then 1–2 g/h</strong> up to 24 h at <strong>&lt;32 weeks</strong> <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source]</span>. <strong>ACOG CO 455 (Reaffirmed 2026):</strong> endorses neuroprotection &lt;32 weeks (specifies no single dose regimen) <span class="badge b-guide">[GUIDELINE — ACOG CO 455]</span>.
+            </div>
+          </div>
+        </div>
+
+        <div class="dual-grid" id="card6Dual">
+          <div class="res-box res-egypt" data-mode="egypt">
+            <div class="res-title">Tocolysis &amp; Antenatal Corticosteroids</div>
+            <ul class="clean-list">
+              <li><strong>Prophylactic Tocolysis (Disagreement):</strong> UpToDate says no benefit from prophylactic tocolysis before surgery <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>; ESGO/INCIP 2025 states prophylactic tocolytics may be considered beyond 22 weeks if uterine manipulation is expected (Grade C) <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025]</span>.</li>
+              <li><strong>Therapeutic Tocolysis (NICE NG25 1.8.2–1.8.5, 2022 — replaces archived RCOG GTG 1b):</strong> <strong>Nifedipine</strong> is first-line: consider at <strong>24+0–25+6w</strong>, offer at <strong>26+0–33+6w</strong> with intact membranes; if contraindicated offer an oxytocin receptor antagonist; do NOT offer betamimetics (<em>no dose is given by NICE</em>) <span class="badge b-guide">[GUIDELINE — NICE NG25 2022; ACOG PB 171 Reaffirmed 2022]</span>. Nifedipine 10–20 mg PO q4–6h (max 160 mg/day) <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>.</li>
+              <li><strong>Antenatal Corticosteroids:</strong> <strong>NICE NG25 (1.9):</strong> offer at 24+0–33+6w, consider at 34+0–35+6w, discuss at 22+0–23+6w <span class="badge b-guide">[GUIDELINE — NICE NG25 2022]</span>. <strong>ACOG:</strong> CO 713 (Reaffirmed 2024) &amp; Practice Advisory (Sept 2021) for 22 weeks <span class="badge b-guide">[GUIDELINE — ACOG CO 713 / 2021 Advisory]</span>. Regimen: Betamethasone 12 mg IM repeated after 24 h <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>; Dexamethasone 6 mg IM q12h &times; 4 <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>.</li>
+            </ul>
+          </div>
+          <div class="res-box res-opt" data-mode="opt">
+            <div class="res-title">Emergency Delivery, Neonatal &amp; Maternal Resuscitation</div>
+            <ul class="clean-list">
+              <li><strong>Non-Reassuring Intraoperative FHR:</strong> General anesthesia reduces FHR variability and lowers baseline by 10–25 bpm (not distress alone). For persistent bradycardia/late decelerations: increase LUD, 100% FiO<sub>2</sub>, restore maternal BP, release pneumoperitoneum/retraction, check EtCO<sub>2</sub>/Hb, consider IV nitroglycerin <span class="badge b-uptodate">[UPTODATE — Apr/Oct 2026]</span>.</li>
+              <li><strong>Neonatal Resuscitation (AHA/AAP 2025):</strong> Support ventilation with <strong>PPV and warmth</strong> <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span>. <strong>AHA/AAP 2025 Neonatal Resuscitation:</strong> deferred cord clamping &ge;60 s; IV epinephrine (umbilical venous route) if HR &lt;60 bpm despite effective ventilation and chest compressions <span class="badge b-guide">[GUIDELINE — AHA/AAP 2025]</span>. Routine neonatal naloxone avoidance is <span class="badge b-unsourced">[UNVERIFIED IN 2025 PRIMARY TEXT]</span>.</li>
+              <li><strong>Maternal Cardiac Arrest:</strong> Chest compressions supine with continuous <strong>manual LUD</strong>; <strong>Epinephrine 1 mg IV every 3–5 min</strong> <span class="badge b-guide">[GUIDELINE — AHA 2025 Adult ALS]</span>. Resuscitative Cesarean Delivery at 4 min aiming for delivery by 5 min <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span> <span class="badge b-unsourced">[2025 AHA ADULT PRIMARY TEXT UNVERIFIED]</span>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 7: Non-Scored Postoperative High-Acuity Trigger Checklist -->
+    <div class="card">
+      <div class="card-header">
+        <span>7. Postoperative Maternal Disposition &amp; High-Acuity Trigger Checklist</span>
+        <span style="font-size:12px; opacity:0.9;">Non-Scored Checklist &bull; UpToDate Apr 2026 &bull; ERAS Cardiac/STS 2024</span>
+      </div>
+      <div class="card-body">
+        <div class="disp-banner" id="icuBanner"></div>
+        <div class="grid-cards">
+          <div class="sub-card">
+            <h4>1. Surgical &amp; Cardiac Considerations</h4>
+            <label class="chk-item">
+              <input type="checkbox" id="chkCardiac" onchange="updateDisposition()" />
+              <span><strong>Cardiac Surgery (CPB / Off-Pump):</strong> Postoperative location depends on the patient, complexity, and unit resources <span class="badge b-uptodate">[UPTODATE — Apr 1, 2026]</span>; ERAS Cardiac/STS 2024 supports early extubation (&lt;6 h) in selected adults <span class="badge b-cons">[CLINICAL PRACTICE / CONSENSUS — ERAS Cardiac/STS 2024]</span>.</span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" id="chkNeuro" onchange="updateDisposition()" />
+              <span><strong>Major Intracranial / High Cervical Spine Surgery:</strong> Serial neuro-checks &amp; CPP control <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" id="chkHemorrhage" onchange="updateDisposition()" />
+              <span><strong>Major Hemorrhage (&gt;1,500 mL) or Ongoing Transfusion / Coagulopathy</strong> <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+          </div>
+          <div class="sub-card">
+            <h4>2. Hemodynamic &amp; Sepsis Considerations</h4>
+            <label class="chk-item">
+              <input type="checkbox" id="chkVaso" onchange="updateDisposition()" />
+              <span><strong>Ongoing Vasopressor or Inotrope Infusion</strong> <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" id="chkSepsis" onchange="updateDisposition()" />
+              <span><strong>Maternal Sepsis / Septic Shock / Diffuse Peritonitis</strong> with organ dysfunction <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+          </div>
+          <div class="sub-card">
+            <h4>3. Airway &amp; Respiratory Considerations</h4>
+            <label class="chk-item">
+              <input type="checkbox" id="chkVent" onchange="updateDisposition()" />
+              <span><strong>Postoperative Mechanical Ventilation</strong> or severe airway/laryngeal edema <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" id="chkHypox" onchange="updateDisposition()" />
+              <span><strong>Refractory Hypoxemia (FiO<sub>2</sub> &gt;0.50)</strong> or pulmonary edema / aspiration pneumonitis <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+          </div>
+          <div class="sub-card">
+            <h4>4. Obstetric &amp; Fetal Surveillance</h4>
+            <label class="chk-item">
+              <input type="checkbox" id="chkPreec" onchange="updateDisposition()" />
+              <span><strong>Severe Preeclampsia / Eclampsia / HELLP</strong> or active IV MgSO<sub>4</sub> infusion <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span></span>
+            </label>
+            <label class="chk-item">
+              <input type="checkbox" id="chkFhrPost" onchange="updateDisposition()" />
+              <span><strong>Unstable Postoperative FHR / Preterm Labor</strong> requiring continuous CTG + tocolysis where L&amp;D lacks high-acuity nursing <span class="badge b-uptodate">[UPTODATE — Apr 1, 2026]</span></span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 8: Anthropometrically Scaled Pharmacometric Reference Calculator -->
+    <div class="card">
+      <div class="card-header">
+        <span>8. Pharmacometric Reference Calculator (<span id="calcHeaderSummary">TBW 75 kg • IBW 55.1 kg • LBW 49.4 kg</span>)</span>
+        <span style="font-size:12px; opacity:0.9;">Educational Reference &bull; Hard Caps &amp; Weight Scalars Enforced</span>
+      </div>
+      <div class="card-body">
+        <div class="callout callout-warn" style="margin-bottom:12px;">
+          <strong>Pharmacometric &amp; Regulatory Safety Rules:</strong>
+          Propofol uses <strong>LBW</strong> in obesity (BMI &ge;30 kg/m&sup2;); Rocuronium uses <strong>IBW</strong> (Devine); Succinylcholine uses <strong>TBW</strong>. Local anesthetic ceilings reflect <strong>FDA healthy adult product labels</strong> (not a safe-dose guarantee, not pregnancy-specific). <strong>20% Intralipid</strong> uses a fixed <strong>100 mL bolus above 70 kg</strong> per <strong>ASRA LAST 2020</strong>.
+        </div>
+        <div class="calc-grid" id="calcGrid"></div>
+      </div>
+    </div>
+
+    <!-- CARD 9: Complete 27-Entry Numbered Bibliography -->
+    <div class="card">
+      <div class="card-header">
+        <span>9. Complete Reference Bibliography (27 Primary &amp; Secondary Sources)</span>
+        <span style="font-size:12px; opacity:0.9;">Verified 26 Nov 2026 &bull; Next Review 26 Nov 2027</span>
+      </div>
+      <div class="card-body">
+        <ol class="bib-list">
+          <li><strong>ACOG Committee Opinion No. 775:</strong> Nonobstetric Surgery During Pregnancy. <em>Obstet Gynecol</em> 2019;133:e285–e286 (interim-updated 7 Aug 2026). <a href="https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/04/nonobstetric-surgery-during-pregnancy" target="_blank" rel="noopener">ACOG Link</a></li>
+          <li><strong>ACOG Committee Opinion No. 713:</strong> Antenatal Corticosteroid Therapy for Fetal Maturation. <em>Obstet Gynecol</em> 2017;130:e102–e109 (Reaffirmed 2024) &amp; ACOG Practice Advisory: Use of Antenatal Corticosteroids at 22 Weeks of Gestation (Sept 2021). <a href="https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2021/09/use-of-antenatal-corticosteroids-at-22-weeks-of-gestation" target="_blank" rel="noopener">ACOG Advisory</a></li>
+          <li><strong>ACOG Committee Opinion No. 455:</strong> Magnesium Sulfate Before Anticipated Preterm Birth for Neuroprotection. <em>Obstet Gynecol</em> 2010;115:669–671 (Reaffirmed 2026).</li>
+          <li><strong>ACOG Practice Bulletin No. 171:</strong> Management of Preterm Labor. <em>Obstet Gynecol</em> 2016;128:e155–e164 (Reaffirmed 2022). <a href="https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2016/10/management-of-preterm-labor" target="_blank" rel="noopener">ACOG Link</a></li>
+          <li><strong>ACOG Practice Bulletin No. 222:</strong> Gestational Hypertension and Preeclampsia. <em>Obstet Gynecol</em> 2020;135:e237–e260 (Reaffirmed 2026).</li>
+          <li><strong>ACOG / SMFM Obstetric Care Consensus No. 6:</strong> Periviable Birth. <em>Obstet Gynecol</em> 2017;130:e187–e199 (Reaffirmed 2025).</li>
+          <li><strong>RCOG Green-top Guideline No. 37a (Interim Position Statement, Sept 2026):</strong> Reducing the Risk of Venous Thromboembolism during Pregnancy and the Puerperium (2015, amended 2023; Sept 2026 interim weight-stratified LMWH statement; full update in progress). <a href="https://www.rcog.org.uk/media/bzkdicre/position-statement-gtg37a-final-version.pdf" target="_blank" rel="noopener">RCOG PDF</a></li>
+          <li><strong>NICE Guideline NG25:</strong> Preterm Labour and Birth (updated 10 June 2022; replaces archived RCOG GTG 1b). <a href="https://www.nice.org.uk/guidance/ng25/chapter/recommendations" target="_blank" rel="noopener">NICE Link</a></li>
+          <li><strong>ESC Guidelines (2025):</strong> 2025 ESC Guidelines for the Management of Cardiovascular Diseases during Pregnancy. <em>Eur Heart J</em> 2025;46:4462–4568 (Section 8.7 &amp; Recommendation Table 8, citing van Steenbergen et al. 2022). <a href="https://academic.oup.com/eurheartj/article/46/43/4462/8234487" target="_blank" rel="noopener">OUP Link</a></li>
+          <li><strong>van Steenbergen GJ, Tsang QHY, van der Heijden OWH, et al.:</strong> Maternal and fetal outcomes of cardiac surgery during pregnancy: a systematic review and meta-analysis (cited in ESC 2025 Section 8.7).</li>
+          <li><strong>Jha N, Jha AK, Chand Chauhan R, Chauhan NS:</strong> Maternal and Fetal Outcome After Cardiac Operations During Pregnancy: A Meta-Analysis. <em>Ann Thorac Surg</em> 2018;106:618–626 (cited in UpToDate Apr 2026).</li>
+          <li><strong>Grant MC, Crisafi C, Alvarez A, et al. (ERAS Cardiac / STS):</strong> Perioperative Care in Cardiac Surgery: A Joint Consensus Statement by the Enhanced Recovery After Surgery (ERAS) Cardiac Society, ERAS International Society, and The Society of Thoracic Surgeons (STS). <em>Ann Thorac Surg</em> 2024;117:669–689.</li>
+          <li><strong>STS / SCA / AmSECT Clinical Practice Guidelines (2018):</strong> Anticoagulation During Cardiopulmonary Bypass. <em>J Extra Corpor Technol</em> 2018;50:1–14. <a href="https://www.sts.org/sites/default/files/documents/Anticoagulation-During-Cardiopulmonary-Bypass-Guideline-2018.pdf" target="_blank" rel="noopener">STS PDF</a></li>
+          <li><strong>ASRA Pain Medicine (Fifth Edition, 2025):</strong> Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: American Society of Regional Anesthesia and Pain Medicine Evidence-Based Guidelines. <em>Reg Anesth Pain Med</em> 2025 (and Egyptian Health Council adaptation, updated 22 Apr 2026). <a href="https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2025/01/31/regional-anesthesia-in-the-patient-receiving-antithrombotic-or-thrombolytic-therapy-american-society-of-regional-anesthesia-and-pain-medicine-evidence-based-guidelines-(fifth-edition)" target="_blank" rel="noopener">ASRA Link</a></li>
+          <li><strong>ASRA LAST Checklist (2020):</strong> Checklist for Treatment of Local Anesthetic Systemic Toxicity. <a href="https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf" target="_blank" rel="noopener">ASRA LAST PDF</a></li>
+          <li><strong>U.S. FDA Prescribing Information — Lidocaine Hydrochloride Injection (2024):</strong> Label maximums (4.5 mg/kg up to 300 mg plain; 7 mg/kg up to 500 mg with epinephrine). <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/006488s100lbl.pdf" target="_blank" rel="noopener">FDA Label PDF</a></li>
+          <li><strong>U.S. FDA / DailyMed Prescribing Information — Bupivacaine Hydrochloride Injection:</strong> Label maximums (up to 175 mg without epinephrine; up to 225 mg with epinephrine; repeatable q3h, max 400 mg/24h). <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e6a55f0-5107-4ea9-9ee1-5c6c09bbe4a6" target="_blank" rel="noopener">DailyMed Link</a></li>
+          <li><strong>U.S. FDA Drug Safety Communications:</strong> (a) FDA Requests Removal of All Ranitidine Products (Zantac) from the Market (April 2020); (b) Avoid Use of NSAIDs in Pregnancy at 20 Weeks or Later (Oct 2020, updated 1 Sept 2022). <a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic" target="_blank" rel="noopener">FDA NSAID Link</a></li>
+          <li><strong>ESGO / INCIP Pocket Guidelines (2025):</strong> Management of Gynecological Cancers During Pregnancy (<em>Int J Gynecol Cancer</em> 2025;35:101975). <a href="https://www.esgo.org/media/2026/09/Pocket-Guidelines_Management-of-Gynae-Cancers-During-Pregnancy-.pdf" target="_blank" rel="noopener">ESGO PDF</a></li>
+          <li><strong>Park S, et al. (ASCO Guideline, 2025):</strong> Management of Cancer During Pregnancy: ASCO Guideline. <em>J Clin Oncol</em> 2025;43:1720–1741 (early-stage breast cancer SLNB guidance). <a href="https://ascopubs.org/doi/10.1200/JCO-25-02115" target="_blank" rel="noopener">JCO Link</a></li>
+          <li><strong>SAGES Guidelines (2017 &amp; 2024):</strong> Guidelines for the Use of Laparoscopy During Pregnancy (2017; <a href="https://www.sages.org/publications/guidelines/guidelines-for-the-use-of-laparoscopy-during-pregnancy/" target="_blank" rel="noopener">SAGES 2017</a>) &amp; Kumar SS et al., <em>Surg Endosc</em> 2024;38:2947 (appendicitis, biliary disease, IBD).</li>
+          <li><strong>OAA / DAS (2015) &amp; OAA QRH (Feb 2024):</strong> Mushambi MC et al., Obstetric Anaesthetists' Association and Difficult Airway Society guidelines for difficult/failed tracheal intubation in obstetrics (<em>Anaesthesia</em> 2015;70:1286–1306; <a href="https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" target="_blank" rel="noopener">OAA/DAS 2015</a>) &amp; OAA Quick Reference Handbook Feb 2024 (<a href="https://www.oaa-anaes.ac.uk/downloads/oaa-qrh/february-2024/final-obs-qrh-feb-9th-24-14.pdf" target="_blank" rel="noopener">OAA QRH PDF</a>).</li>
+          <li><strong>DAS (2025) &amp; AIDAA (2025) Adult Airway Guidelines:</strong> Difficult Airway Society 2025 adult guidelines (<em>Br J Anaesth</em> 2025; <a href="https://www.bjanaesthesia.org/article/S0007-0912(25)00693-2/fulltext" target="_blank" rel="noopener">BJA Link</a>) &amp; All India Difficult Airway Association 2025 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153/" target="_blank" rel="noopener">PMC Link</a>).</li>
+          <li><strong>ASCIA Guidelines:</strong> Acute Management of Anaphylaxis in Pregnancy. <a href="https://www.allergy.org.au/hp/anaphylaxis/acute-management-in-pregnancy-guidelines" target="_blank" rel="noopener">ASCIA Link</a></li>
+          <li><strong>AHA / AAP (2025):</strong> 2025 American Heart Association / American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care — Neonatal Resuscitation &amp; Adult ALS (<em>Circulation</em> Oct 2025). <a href="https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001367" target="_blank" rel="noopener">AHA Neonatal</a> | <a href="https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support" target="_blank" rel="noopener">AHA Adult ALS</a></li>
+          <li><strong>ASA Practice Guidelines (2017 &amp; 2023 Modular Update) &amp; SOAP (2019):</strong> Preoperative Fasting (<em>Anesthesiology</em> 2023;138:132) &amp; SOAP Statement on Sugammadex During Pregnancy and Lactation (2019; <a href="https://www.soap.org/assets/docs/SOAP_Statement_Sugammadex_During_Pregnancy_Lactation_APPROVED.pdf" target="_blank" rel="noopener">SOAP PDF</a>).</li>
+          <li><strong>UpToDate Commercial Point-of-Care Reviews (2026):</strong> (A) Woodward SK, Hepner DL, Little S, Nussmeier NA: <em>Anesthesia for nonobstetric surgery during pregnancy</em> (updated Oct 28, 2026); (B) Norwitz ER, Park JS, Hepner DL, Metz TD, Ramos SZ: <em>Nonobstetric surgery in pregnant patients: Patient counseling, surgical considerations, and obstetric management</em> (updated Apr 1, 2026).</li>
+        </ol>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="toast" id="toastMsg">Handover note copied to clipboard!</div>
+
+  <script>
+    const STATE = {
+      ga: 26,
+      tbw: 75,
+      ht: 163,
+      urgency: 'urgent',
+      spec: 'grp1',
+      mode: 'both',
+      drawerOpen: true
+    };
+
+    const DRUG_DATA = [
+      { name: "Propofol (Induction / TIVA)", transfer: "Rapid placental transfer; rapidly cleared by neonate", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Standard induction dose (2 mg/kg; scale to LBW in obesity) unchanged in pregnancy. Preferred TIVA conversion if emergency cesarean occurs to restore uterine tone." },
+      { name: "Volatile Agents (Sevoflurane, Isoflurane, Desflurane)", transfer: "Rapid transfer; proportional to duration/MAC", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "MAC decreased by 30–40%. Relaxes myometrium (helpful during abdominal surgery); stop immediately if emergency delivery occurs to prevent uterine atony." },
+      { name: "Nitrous Oxide (N2O)", transfer: "Rapid transfer (F/M ratio ~0.8)", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Inhibits methionine synthetase; UpToDate authors typically avoid N2O in the first trimester (commercial secondary practice, not a society rule). Give neonatal O2 if used immediately prior to delivery." },
+      { name: "Succinylcholine & Rocuronium (NMBAs)", transfer: "Minimal transfer (highly ionized, low lipid solubility)", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Safe across all trimesters; negligible fetal paralysis. UpToDate prefers succinylcholine (TBW) over rocuronium (IBW) because sugammadex is avoided. Potentiated by MgSO4." },
+      { name: "Sugammadex", transfer: "Binds free progesterone; limited human fetal data", tier: "b-cons", tierLabel: "[CLINICAL PRACTICE / CONSENSUS — SOAP 2019]", note: "Not FDA-approved in pregnancy. SOAP (2019, current) advises avoiding in early pregnancy and avoiding/using cautiously near term or if delivery possible (APSF 2025 letters dispute SOAP 2019, though SOAP remains current)." },
+      { name: "Neostigmine + Atropine", transfer: "Neostigmine crosses faster than Glycopyrrolate", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Neostigmine (0.03–0.07 mg/kg, max 5 mg) paired with Atropine (~15 mcg/kg; 10–15 mcg/kg per UpToDate) rather than glycopyrrolate to prevent fetal bradycardia." },
+      { name: "Fentanyl / Remifentanil / Morphine", transfer: "Crosses placenta; no teratogenicity in single surgical use", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Increased unbound fraction due to lower albumin. Reduces FHR variability intraoperatively; prepare neonatal PPV if given shortly before emergency delivery." },
+      { name: "Midazolam (Short-Acting Benzodiazepine)", transfer: "Crosses placenta", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Safe in small titrated doses (e.g., 1 mg IV) after risk-benefit evaluation; pregnant patients exhibit increased sensitivity." },
+      { name: "Bupivacaine (Local Anesthetic)", transfer: "Crosses placenta (ion trapping in fetal acidosis)", tier: "b-fda", tierLabel: "[FDA LABEL MAXIMUM — Not pregnancy-specific]", note: "Healthy adult FDA label maximum: up to 175 mg plain, up to 225 mg with epinephrine (repeatable q3h, max 400 mg/24h). Pregnancy lowers LAST threshold [UPTODATE — Oct 28, 2026]." },
+      { name: "Lidocaine (Local Anesthetic)", transfer: "Crosses placenta", tier: "b-fda", tierLabel: "[FDA LABEL MAXIMUM — Not pregnancy-specific]", note: "Healthy adult FDA 2024 label maximum: 4.5 mg/kg up to 300 mg plain; 7 mg/kg up to 500 mg with epinephrine. Not a safe-dose guarantee; pregnancy increases LAST susceptibility." },
+      { name: "Acetaminophen (Paracetamol)", transfer: "Crosses placenta", tier: "b-guide", tierLabel: "[GUIDELINE — ESGO/INCIP 2025; UPTODATE]", note: "First-line analgesic and antipyretic across all stages of pregnancy (lowest effective dose, shortest duration)." },
+      { name: "NSAIDs (Ketorolac, Ibuprofen, Diclofenac)", transfer: "Crosses placenta", tier: "b-guide", tierLabel: "[GUIDELINE — FDA Sept 2022]", note: "FDA Sept 2022: limit 20–30 weeks (ultrasound amniotic fluid if >48h), avoid >=30 weeks (premature ductus arteriosus closure). UpToDate notes NSAIDs generally avoided >20 weeks." },
+      { name: "Indomethacin (Short-Course Tocolytic/Analgesic)", transfer: "Crosses placenta", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "UpToDate Oct 2026: short course (48h) may be considered <32 weeks for dual postoperative analgesia and tocolysis after uterus-irritating surgery (conflicts with FDA >=30w avoidance)." },
+      { name: "Ondansetron & Dexamethasone (PONV)", transfer: "Crosses placenta", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Ondansetron safe for PONV. Dexamethasone commonly used for PONV prophylaxis (avoid in diabetes; account for prior antenatal betamethasone). Avoid Scopolamine patch." },
+      { name: "Famotidine & Sodium Citrate", transfer: "Famotidine crosses; Sodium Citrate non-absorbable", tier: "b-uptodate", tierLabel: "[UPTODATE — Oct 28, 2026]", note: "Famotidine 20 mg IV/PO 30–45 min pre-op + 30 mL Sodium Citrate en route to OR. Ranitidine products were withdrawn (FDA request, April 2020)." },
+      { name: "Enoxaparin (LMWH)", transfer: "Does NOT cross placenta", tier: "b-guide", tierLabel: "[GUIDELINE — RCOG Sept 2026]", note: "RCOG Sept 2026 interim table: <100 kg: 40 mg; 100–129 kg: 60 mg; 130–169 kg: 80 mg; >=170 kg: 0.6 mg/kg (Dalteparin & Tinzaparin also in table). Observe ASRA 2025 neuraxial intervals." },
+      { name: "Epinephrine (Context-Specific Dosing)", transfer: "Crosses placenta; dose-dependent uterine vasoconstriction", tier: "b-guide", tierLabel: "[GUIDELINE — ASRA 2020 / ASCIA / OAA 2024 / AHA 2025]", note: "LAST: start <1 mcg/kg IV (ASRA 2020). Anaphylaxis: 500 mcg (0.5 mg) IM q5min; do NOT withhold in pregnancy (ASCIA / OAA 2024). Cardiac Arrest: 1 mg IV q3–5min + LUD (AHA 2025)." },
+      { name: "Technetium-99m (Tc-99m) vs. Blue Dyes (SLNB)", transfer: "Tc-99m minimal fetal exposure; Blue dyes cross", tier: "b-guide", tierLabel: "[GUIDELINE — Park et al., JCO 2025]", note: "Park et al., J Clin Oncol 2025;43:1720–1741 (ASCO guideline for early-stage breast cancer — Tc-99m preferred over blue dye; flagged as extrapolation to gynecologic SLNB)." }
+    ];
+
+    const SPECIALTIES = {
+      grp1: {
+        title: "Group 1: Abdominopelvic, Laparoscopic & Urologic Surgery",
+        subtypes: [
+          "<strong>Open Abdominopelvic &amp; Corpus Luteum:</strong> Minimize uterine manipulation; avoid routine prophylactic tocolytics <span class='badge b-guide'>[GUIDELINE — ACOG CO 775]</span>. If corpus luteum is removed or disrupted before 7–9 weeks, administer <strong>vaginal progesterone 100 mg q12h until 10–12 weeks</strong> <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span> (ESGO/INCIP 2025: if ovary with corpus luteum removed before 10–12 weeks, Grade A <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>).",
+          "<strong>Laparoscopic Surgery:</strong> Laparoscopy can be performed in <strong>any trimester</strong>; choice based on surgeon skill and indication <span class='badge b-guide'>[GUIDELINE — SAGES 2017; ACOG CO 775]</span> <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span>. Pneumoperitoneum pressure: <strong>SAGES 2017: 10–15 mmHg</strong> <span class='badge b-guide'>[GUIDELINE — SAGES 2017]</span>; <strong>UpToDate Apr 2026</strong> (citing an expert consensus group): open entry if fundus above umbilicus and pneumoperitoneum <strong>under 16 mmHg</strong> <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span>; <strong>ESGO/INCIP 2025:</strong> limit time and pressure (no numeric cutoff) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>. (<em>Note: SAGES 2024 covers appendicitis, biliary disease, and IBD only.</em>)",
+          "<strong>Urologic / Renal Surgery:</strong> High urosepsis risk with obstructing calculi; avoid high pelvicalyceal irrigation pressures; low-dose saddle/T10 spinal (7.5–10 mg hyperbaric bupivacaine) preferred for lower tract endoscopy <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        regional: "<strong>Neuraxial &amp; Truncal Blocks:</strong> Single-shot Spinal (T10–S4 for &lt;90 min urologic/pelvic cases) or CSE / Thoracic-Lumbar Epidural (T4–T6 for open laparotomy) <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>. Neuraxial local anesthetic dose reduction of 25–30% near term and bilateral ultrasound-guided <strong>TAP, Quadratus Lumborum (QL), or Thoracic ESP</strong> blocks are <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+        egypt: [
+          "Open Hasson trocar entry + CO<sub>2</sub> insufflation pressure <strong>10–15 mmHg</strong> <span class='badge b-guide'>[GUIDELINE — SAGES 2017]</span> with LUD and EtCO<sub>2</sub> 30–32 mmHg.",
+          "Bilateral ultrasound-guided TAP or Rectus Sheath block with 0.25% Bupivacaine (within adult FDA label ceiling) + IV Acetaminophen.",
+          "Pre- and post-op Doppler FHR (&lt;viable) or CTG (viable); intermittent intraoperative ultrasound if pneumoperitoneum blocks external CTG."
+        ],
+        opt: [
+          "Laparoscopy at <strong>10–15 mmHg</strong> <span class='badge b-guide'>[GUIDELINE — SAGES 2017]</span> (and &lt;16 mmHg per UpToDate) with warm humidified CO<sub>2</sub>.",
+          "Ultrasound-guided Quadratus Lumborum (QL) or Thoracic ESP block (or CSE with intrathecal morphine + 24h respiratory monitoring <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>).",
+          "Dedicated obstetric sonographer/MFM in OR for intermittent intraoperative FHR Doppler during laparoscopy."
+        ]
+      },
+      grp2: {
+        title: "Group 2: Orthopedic, Trauma & Ophthalmic / Minor Surface Surgery",
+        subtypes: [
+          "<strong>Orthopedic &amp; Trauma:</strong> Regional anesthesia preferred over general anesthesia when feasible <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>. Stagger bilateral tourniquet deflation and anticipate Bone Cement Implantation Syndrome (BCIS) <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>; apply RCOG Sept 2026 VTE prophylaxis.",
+          "<strong>Ophthalmic &amp; Minor Surface:</strong> Before 24w, MAC with minimal titration is suitable; after 24w, UpToDate typically avoids sedation with MAC due to aspiration/hypoventilation risk <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>. Use 2.5% phenylephrine max (avoid 10%) and apply <strong>2–3 min nasolacrimal punctal occlusion</strong> <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        regional: "<strong>Peripheral Nerve Blocks &amp; Low-Dose Neuraxial:</strong> Upper limb: Ultrasound-guided Supraclavicular, Infraclavicular, or Axillary brachial plexus block. Lower limb: Femoral/Adductor canal + Sciatic/Popliteal block (gravid uterus may make femoral block technically harder <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>) or unilateral/low-dose Spinal. Verify <strong>ASRA 2025</strong> LMWH intervals.",
+        egypt: [
+          "Ultrasound-guided peripheral nerve block (0.25%–0.5% Bupivacaine or 1.5% Lidocaine) or low-dose spinal with LUD wedge.",
+          "Avoid sedative polypharmacy; if anxious, titrate Midazolam 1 mg IV <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>.",
+          "For ophthalmic cases: use 2.5% Phenylephrine drops with 2–3 min punctal occlusion <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        opt: [
+          "Dual-guidance (Ultrasound + Nerve Stimulator) peripheral nerve block or continuous perineural catheter.",
+          "Sub-Tenon / topical anesthesia with continuous capnography and LUD.",
+          "IPC boots on non-operative limb + RCOG Sept 2026 weight-stratified Enoxaparin."
+        ]
+      },
+      grp3: {
+        title: "Group 3: Oncology / Cancer Surgery (ESGO/INCIP 2025 & ASCO 2025)",
+        subtypes: [
+          "<strong>Gynecologic Cancer Surgery (Ovarian, Cervical, Vulvar Only):</strong> Surgery that cannot be postponed should be performed during pregnancy; under general anesthesia it should not be postponed (Grade B) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>.",
+          "<strong>Cytoreductive / HIPEC Split:</strong> <strong>Cytoreductive surgery for advanced ovarian cancer is NOT recommended during pregnancy (Grade D)</strong> <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>. HIPEC contraindication and definitive postpartum debulking are <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+          "<strong>Chemotherapy Timing (ESGO/INCIP 2025):</strong> Chemotherapy is <strong>NOT recommended before 12 weeks</strong>; 3-weekly regimens not after 35 weeks, weekly regimens not after 36 weeks; plan delivery <strong>&ge;3 weeks after the last 3-weekly course</strong> (Grade D/B) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>.",
+          "<strong>Sentinel Lymph Node Biopsy (SLNB):</strong> <strong>Technetium-99m (Tc-99m) is preferred over blue dye</strong> per <strong>Park et al., <em>J Clin Oncol</em> 2025;43:1720–1741</strong> (ASCO guideline for early-stage breast cancer — <em>flagged here as extrapolation to gynecological SLNB</em>) <span class='badge b-guide'>[GUIDELINE — ASCO 2025 (Breast Extrapolation)]</span>. ESGO/INCIP 2025 notes indocyanine green mapping is not routine in cervical/vulvar cancer <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>."
+        ],
+        regional: "<strong>Analgesia &amp; Pre-Op Organ Screening (ESGO/INCIP 2025, Grade B):</strong> Continuous epidural, acetaminophen, and opioids are the best available analgesia <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025, Grade B]</span> (platelet/coagulation check before neuraxial block is standard clinical practice). Pre-op: <strong>maternal echocardiogram in case of exposure to anthracyclines; pulmonary function tests for bleomycin</strong> (Grade B) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025, Grade B]</span>; trastuzumab screening is <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+        egypt: [
+          "Maternal echocardiogram if prior anthracyclines; PFTs if prior bleomycin <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025, Grade B]</span>.",
+          "Continuous epidural or ultrasound-guided truncal/chest wall block + acetaminophen and opioids (respect FDA NSAID limits).",
+          "Compression stockings/IPC during surgery + prophylactic LMWH for &ge;10 days post-op (Grade C) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025]</span>."
+        ],
+        opt: [
+          "Multidisciplinary Tumor Board + MFM + Neonatology timing &amp; corticosteroid plan (24+0–33+6w per NICE NG25 / ACOG CO 713).",
+          "Tc-99m lymphoscintigraphy with intraoperative gamma probe (Park et al., <em>JCO</em> 2025 breast cancer guidance extrapolated to gynecologic SLNB) + continuous epidural/ESP catheter.",
+          "<strong>VTE Prophylaxis (ESGO/INCIP 2025 Grade C + RCOG Sept 2026):</strong> Compression/IPC intraop; prophylactic LMWH &ge;10 days after uncomplicated curative surgery; continue while pelvic tumor load with inflammation (e.g., on chemotherapy), vessel compression, or another risk factor persists; postpartum &ge;10 days, extended to 6 weeks if additional risk factor (plus RCOG Sept 2026 BMI &ge;50 / risk score) <span class='badge b-guide'>[GUIDELINE — ESGO/INCIP 2025 &amp; RCOG Sept 2026]</span>."
+        ]
+      },
+      grp4: {
+        title: "Group 4: Neurosurgery (Cranial & Spine)",
+        subtypes: [
+          "<strong>Intracranial Hemodynamics &amp; Ventilation:</strong> Maintain PaCO<sub>2</sub> 28–32 mmHg (matching pregnancy baseline; avoid severe hyperventilation &lt;25 mmHg) <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>. Target MAP 75–85 mmHg <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+          "<strong>Osmotherapy &amp; Seizures:</strong> Restrict Mannitol to 0.25–0.5 g/kg and use Levetiracetam for seizure prophylaxis (avoid Valproate/Phenytoin teratogenicity) <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+          "<strong>Spine Surgery:</strong> Use prone positioning frames (Jackson/Wilson) leaving the gravid abdomen completely free of compression while maintaining LUD tilt <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        regional: "<strong>Scalp Block &amp; Paraspinal Spine Blocks:</strong> Bilateral Scalp Block (to blunt Mayfield pin hypertension) and bilateral ultrasound-guided Erector Spinae Plane (ESP) or Thoracolumbar Interfascial Plane (TLIP) block <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+        egypt: [
+          "Invasive arterial line before induction + TIVA (Propofol/Remifentanil or Fentanyl) or &lt;1.0 MAC Sevoflurane.",
+          "Anatomic Scalp Block (0.25% Bupivacaine + 1% Lidocaine with epinephrine) + Norepinephrine infusion <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+          "Pre- and post-op FHR/CTG; Neuro-ICU / high-dependency unit postoperatively."
+        ],
+        opt: [
+          "Arterial line + Processed EEG + Quantitative NMT + Cerebral oximetry.",
+          "Ultrasound-guided Scalp Block / bilateral ESP block + Remifentanil + Norepinephrine infusion.",
+          "Continuous intraoperative CTG + MFM/NICU standby if viable fetus."
+        ]
+      },
+      grp5: {
+        title: "Group 5: Cardiac Surgery (CPB / Off-Pump)",
+        subtypes: [
+          "<strong>Maternal &amp; Fetal Mortality Meta-Analyses:</strong> <strong>van Steenbergen et al. 2022 (cited in ESC 2025 Section 8.7):</strong> maternal mortality is <strong>7.3%</strong> and fetal mortality is <strong>26.5% (10.3% in the third trimester)</strong>; cesarean delivery before surgery reduces fetal mortality <span class='badge b-guide'>[GUIDELINE — ESC 2025 Section 8.7]</span>. <strong>Jha et al. 2018 (cited in UpToDate Apr 2026, 1990–2016, n=54):</strong> maternal mortality <strong>11%</strong>, pregnancy loss <strong>33%</strong>, preterm labor/delivery <strong>28%</strong> <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span>.",
+          "<strong>Indications &amp; Delivery Timing Before Cardiac Surgery (Conflict Shown):</strong> Cardiac surgery may be considered when conservative and medical therapy has failed or the mother's life is threatened (Class IIb, C as read) <span class='badge b-guide'>[GUIDELINE — ESC 2025 Table 8]</span>."
+        ],
+        conflictHtml: `
+          <div class="conflict-box">
+            <div class="conflict-title">Source Comparison — Delivery Timing Before Maternal Cardiac Surgery</div>
+            <div class="conflict-cols">
+              <div class="conflict-col">
+                <strong>ESC 2025 Recommendation Table 8 (Class IIa, C as read):</strong><br>
+                Delivery before cardiac surgery should be considered <strong>as soon as the fetus is viable</strong>, based on viability, comorbidities, and neonatal care—<strong>not a fixed gestational age</strong> <span class="badge b-guide">[GUIDELINE — ESC 2025]</span>.
+              </div>
+              <div class="conflict-col">
+                <strong>UpToDate (Apr 1, 2026):</strong><br>
+                Cesarean birth before cardiac surgery should be discussed and even recommended once a favorable gestational age (e.g., <strong>&gt;34 weeks</strong>) is reached <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source]</span>.
+              </div>
+            </div>
+          </div>
+          <div class="callout callout-warn" style="margin-top:8px;">
+            <strong>Cardiopulmonary Bypass (CPB) &amp; Anticoagulation:</strong> Normothermic CPB (&gt;35&deg;C), pump flow &ge;2.5 L/min/m&sup2;, MAP 70–75 mmHg, and pulsatile flow have <strong>no guideline source found</strong> (ESC 2025 notes only that hypothermic distal circulatory arrest increases fetal mortality; ERAS Cardiac/STS 2024 notes adult goal-directed perfusion DO<sub>2</sub>i &ge;280 mL/min/m&sup2; reduces AKI) <span class="badge b-unsourced">[EXPERT OPINION / UNSOURCED]</span>. Adult CPB rule: <strong>ACT &gt;480 s</strong> is reasonable (not pregnancy-specific) <span class="badge b-guide">[GUIDELINE — STS/SCA/AmSECT 2018]</span>.
+          </div>
+          <div class="callout" style="margin-top:8px;">
+            <strong>Off-Label Levosimendan Rescue Box (Evidence GAP):</strong> Standard 6–12 mcg/kg loading bolus is <strong>omitted</strong> in pregnancy/hypotension; infusion <strong>0.05–0.2 mcg/kg/min in D5W only</strong> with <strong>concurrent Norepinephrine</strong>; active metabolite <strong>OR-1896 (t&frac12; 70–80 h)</strong> persists 7–10 days <span class="badge b-unsourced">[OFF-LABEL / DRUG MONOGRAPH / EXPERT OPINION — No guideline source found]</span>.
+          </div>
+        `,
+        regional: "<strong>Chest Wall Fascial Plane Blocks Preferred over Routine Epidural:</strong> Per <strong>ASRA 5th Ed (2025, RAPM; EHC page updated 22 Apr 2026)</strong>, avoid routine thoracic epidural catheter placement with full CPB heparinization; enforce <strong>&ge;60 min before heparin</strong> and joint risk-benefit decision if bloody tap occurs <span class='badge b-guide'>[GUIDELINE — ASRA 5th Ed 2025]</span>. <strong>ERAS Cardiac/STS 2024:</strong> epidural hematoma risk is 1:1,000 to 1:30,000; chest wall fascial plane blocks (<strong>PIFB, TTMP, ESP</strong>) are an effective multimodal component (moderate evidence) <span class='badge b-cons'>[CLINICAL PRACTICE / CONSENSUS — ERAS Cardiac/STS 2024]</span>.",
+        egypt: [
+          "Invasive arterial line + CVC + Foley temperature/urine output + LUD wedge.",
+          "Normothermic CPB (&gt;35&deg;C), flow &ge;2.5 L/min/m&sup2;, MAP 70–75 mmHg <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>; ACT &gt;480 s <span class='badge b-guide'>[GUIDELINE — STS/SCA/AmSECT 2018]</span>.",
+          "Bilateral ultrasound-guided PIFB/ESP block; postoperative location depends on patient complexity and unit resources <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span>."
+        ],
+        opt: [
+          "TEE + Cerebral NIRS + Continuous intraoperative CTG/tocometry (if fetus not delivered pre-CPB) + MFM/NICU team in OR.",
+          "Bilateral continuous ESP/PIFB catheters <span class='badge b-cons'>[CLINICAL PRACTICE / CONSENSUS — ERAS Cardiac/STS 2024]</span>.",
+          "Postoperative CTICU / high-acuity recovery tailored to patient and unit resources <span class='badge b-uptodate'>[UPTODATE — Apr 1, 2026]</span> (ERAS Cardiac/STS 2024 supports early extubation &lt;6 h in selected adults)."
+        ]
+      },
+      grp6: {
+        title: "Group 6: ENT & Shared Airway Surgery",
+        subtypes: [
+          "<strong>Pregnancy Airway Edema &amp; Shared Airway:</strong> Hormonal capillary engorgement and airway edema increase risk of rapid desaturation and difficult intubation <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span>.",
+          "<strong>Vasoconstrictors &amp; Airway Laser:</strong> Strictly avoid topical Cocaine (placental abruption, severe hypertension) and reduce laser FiO<sub>2</sub> &le;30% during airway laser firing <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        regional: "<strong>Topical Airway Anesthesia &amp; Superficial Cervical Plexus Block:</strong> Awake flexible scope or videolaryngoscopic intubation with topical Lidocaine <span class='badge b-guide'>[GUIDELINE — OAA/DAS 2015]</span>; bilateral ultrasound-guided Superficial Cervical Plexus block for neck surgery <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>.",
+        egypt: [
+          "Smaller cuffed ETTs ready: <strong>6.0–6.5 mm ID</strong> <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span> (with 5.5 / 5.0 mm / MLT backup on difficult airway trolley).",
+          "Videolaryngoscope + bougie + front-of-neck cricothyroidotomy kit immediately open in OR <span class='badge b-guide'>[GUIDELINE — OAA/DAS 2015]</span>.",
+          "Superficial Cervical Plexus block for neck surgery; avoid topical cocaine <span class='badge b-unsourced'>[EXPERT OPINION / UNSOURCED]</span>."
+        ],
+        opt: [
+          "HFNC (THRIVE) preoxygenation/apneic oxygenation <span class='badge b-uptodate'>[UPTODATE — Oct 28, 2026]</span> + Videolaryngoscopy + flexible bronchoscope standby.",
+          "Awake topicalized intubation if Mallampati IV / supraglottic edema; cuff pressure manometer (&lt;20–25 cmH<sub>2</sub>O).",
+          "Post-extubation humidified high-flow O<sub>2</sub> + upright/LUD positioning in high-dependency PACU/ICU."
+        ]
+      }
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastMsg');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2800);
+    }
+
+    function toggleDrawer() {
+      STATE.drawerOpen = !STATE.drawerOpen;
+      const drawer = document.getElementById('controlDrawer');
+      const btn = document.getElementById('drawerToggleBtn');
+      if (STATE.drawerOpen) {
+        drawer.classList.remove('collapsed');
+        btn.innerHTML = 'Collapse &#9650;';
+      } else {
+        drawer.classList.add('collapsed');
+        btn.innerHTML = 'Inputs &#9660;';
+      }
+    }
+
+    function syncInputs(type, val) {
+      let num = parseInt(val, 10);
+      if (type === 'ga') {
+        if (isNaN(num)) num = 26;
+        num = Math.max(4, Math.min(42, num));
+        STATE.ga = num;
+        document.getElementById('gaRange').value = num;
+        document.getElementById('gaNum').value = num;
+      } else if (type === 'wt') {
+        if (isNaN(num)) num = 75;
+        num = Math.max(40, Math.min(185, num));
+        STATE.tbw = num;
+        document.getElementById('wtRange').value = num;
+        document.getElementById('wtNum').value = num;
+      } else if (type === 'ht') {
+        if (isNaN(num)) num = 163;
+        num = Math.max(140, Math.min(195, num));
+        STATE.ht = num;
+        document.getElementById('htRange').value = num;
+        document.getElementById('htNum').value = num;
+      }
+      updateAll();
+    }
+
+    function setMode(mode) {
+      STATE.mode = mode;
+      document.getElementById('modeBoth').classList.toggle('active', mode === 'both');
+      document.getElementById('modeEgypt').classList.toggle('active', mode === 'egypt');
+      document.getElementById('modeOpt').classList.toggle('active', mode === 'opt');
+      updateAll();
+    }
+
+    function computeAnthropometrics(tbw, htCm) {
+      const htM = htCm / 100;
+      const bmi = tbw / (htM * htM);
+      // Devine female IBW
+      const ibwRaw = 45.5 + 0.91 * (htCm - 152.4);
+      const ibw = Math.max(35, ibwRaw);
+      // James female LBW; switch to Janmahasatian female LBW if BMI > 40 to prevent paradoxical downward curve
+      let lbw;
+      let lbwFormula = "James";
+      if (bmi > 40) {
+        lbw = (9270 * tbw) / (8780 + 244 * bmi);
+        lbwFormula = "Janmahasatian (BMI >40 safeguard)";
+      } else {
+        lbw = 1.07 * tbw - 148 * Math.pow(tbw / htCm, 2);
+      }
+      lbw = Math.max(35, Math.min(tbw, lbw));
+      return { bmi, ibw, lbw, lbwFormula };
+    }
+
+    function getEnoxaparinDose(tbw) {
+      if (tbw < 100) return "40 mg SC once daily";
+      if (tbw <= 129) return "60 mg SC once daily";
+      if (tbw <= 169) return "80 mg SC once daily";
+      return `${Math.round(tbw * 0.6)} mg SC once daily (0.6 mg/kg)`;
+    }
+
+    function getTrimesterText(ga) {
+      if (ga <= 13) return "1st Trimester (<=13w)";
+      if (ga <= 27) return "2nd Trimester (14–27w)";
+      return "3rd Trimester (>=28w)";
+    }
+
+    function applyDualVisibility() {
+      const grids = document.querySelectorAll('.dual-grid');
+      grids.forEach(grid => {
+        const egyptBox = grid.querySelector('[data-mode="egypt"]');
+        const optBox = grid.querySelector('[data-mode="opt"]');
+        if (!egyptBox || !optBox) return;
+        if (STATE.mode === 'both') {
+          grid.classList.remove('single-col');
+          egyptBox.style.display = 'block';
+          optBox.style.display = 'block';
+        } else if (STATE.mode === 'egypt') {
+          grid.classList.add('single-col');
+          egyptBox.style.display = 'block';
+          optBox.style.display = 'none';
+        } else {
+          grid.classList.add('single-col');
+          egyptBox.style.display = 'none';
+          optBox.style.display = 'block';
+        }
+      });
+    }
+
+    function updateAll() {
+      STATE.urgency = document.getElementById('urgencySelect').value;
+      STATE.spec = document.getElementById('specSelect').value;
+
+      const anthro = computeAnthropometrics(STATE.tbw, STATE.ht);
+      const tri = getTrimesterText(STATE.ga);
+
+      document.getElementById('gaLabel').textContent = `${STATE.ga}w (${tri.split(' ')[0]} Tri)`;
+      document.getElementById('wtLabel').textContent = `${STATE.tbw} kg`;
+      document.getElementById('htLabel').textContent = `${STATE.ht} cm`;
+
+      const specShort = SPECIALTIES[STATE.spec].title.split(':')[0];
+      const modeLabel = STATE.mode === 'both' ? 'Side-by-Side' : (STATE.mode === 'egypt' ? 'Egypt Reality' : 'Optimal-Resource');
+      document.getElementById('miniSummary').textContent = `${STATE.ga}w (${tri.split(' ')[0]} Tri) \u2022 TBW ${STATE.tbw} kg \u2022 ${STATE.ht} cm \u2022 ${specShort} \u2022 ${modeLabel}`;
+
+      // Anthropometric Readout Bar
+      document.getElementById('anthroBar').innerHTML = `
+        <span>TBW: <strong>${STATE.tbw} kg</strong></span>
+        <span>Height: <strong>${STATE.ht} cm</strong></span>
+        <span>BMI: <strong>${anthro.bmi.toFixed(1)} kg/m&sup2;</strong> ${anthro.bmi >= 50 ? '(BMI &ge;50: RCOG Sept 2026 extended LMWH)' : (anthro.bmi >= 30 ? '(Obesity: LBW/IBW scalars active)' : '')}</span>
+        <span>Devine IBW: <strong>${anthro.ibw.toFixed(1)} kg</strong></span>
+        <span>Lean Body Weight (${anthro.lbwFormula}): <strong>${anthro.lbw.toFixed(1)} kg</strong></span>
+      `;
+
+      // Status Pills
+      let viabilityPill = '';
+      if (STATE.ga < 22) {
+        viabilityPill = `<span class="pill pill-info">Previable (${STATE.ga}w): Pre- &amp; Post-Op Doppler FHR (ACOG CO 775)</span>`;
+      } else if (STATE.ga <= 25) {
+        viabilityPill = `<span class="pill pill-warn">Periviable Window (${STATE.ga}w): Individualized MFM/NICU FHR Plan (ACOG CO 775 / Consensus 6)</span>`;
+      } else {
+        viabilityPill = `<span class="pill pill-ok">Viable (${STATE.ga}w): Pre/Post CTG + Continuous Intraop FHR if Feasible (ACOG CO 775)</span>`;
+      }
+
+      let ludPill = STATE.ga >= 18
+        ? `<span class="pill pill-danger">LUD Required (${STATE.ga}w): &ge;15&deg; (ESGO/INCIP &gt;20w) / 15&deg;–30&deg; (UpToDate 18–20w)</span>`
+        : `<span class="pill pill-info">GA ${STATE.ga}w (&lt;18w): Supine OK (ESGO/INCIP: &ge;15&deg; after 16w if twins)</span>`;
+
+      let nsaidPill = '';
+      if (STATE.ga < 20) {
+        nsaidPill = `<span class="pill pill-info">NSAIDs (&lt;20w): Avoid Routine Post-Op Use (UpToDate Oct 2026)</span>`;
+      } else if (STATE.ga < 30) {
+        nsaidPill = `<span class="pill pill-warn">NSAIDs (20–30w): LIMIT USE — US Fluid if &gt;48h (FDA Sept 2022)</span>`;
+      } else {
+        nsaidPill = `<span class="pill pill-danger">NSAIDs (&ge;30w): AVOID (FDA Sept 2022) vs. Indomethacin &lt;32w (UpToDate)</span>`;
+      }
+
+      let steroidPill = (STATE.ga >= 22 && STATE.ga <= 35)
+        ? `<span class="pill pill-warn">Steroids Window (${STATE.ga}w): Offer 24+0–33+6w; Consider 34+0–35+6w; Discuss 22+0–23+6w (NICE NG25 / ACOG)</span>`
+        : '';
+
+      document.getElementById('statusStrip').innerHTML = `
+        <span class="pill pill-info">${tri}</span>
+        ${viabilityPill}
+        ${ludPill}
+        ${nsaidPill}
+        ${steroidPill}
+      `;
+
+      // Timing Box
+      const timingMap = {
+        urgent: { cls: 'callout-teal', title: 'Urgent / Non-Deferrable Surgery — Proceed Regardless of Trimester', desc: 'Medically indicated surgery must never be denied or delayed due to pregnancy, as delay worsens maternal and fetal outcomes. <span class="badge b-guide">[GUIDELINE — ACOG CO 775 (2019, interim-updated 7 Aug 2026)]</span>' },
+        emergency: { cls: 'callout-danger', title: 'Emergent / Life- or Limb-Threatening Surgery — Immediate Intervention', desc: 'Proceed immediately with concurrent maternal resuscitation, LUD tilt, RSII aspiration precautions, and simultaneous obstetric/neonatal notification. <span class="badge b-guide">[GUIDELINE — ACOG CO 775 (7 Aug 2026)]</span>' },
+        semi: { cls: 'callout-warn', title: 'Semi-Elective Surgery — Optimal Window is Early 2nd Trimester', desc: 'When surgery cannot wait until postpartum but is not emergent, early 2nd trimester minimizes 1st-trimester organogenesis/spontaneous loss confounding and avoids 3rd-trimester uterine size/preterm labor risk. <span class="badge b-uptodate">[UPTODATE — Commercial Secondary Source, Apr 1, 2026]</span>' },
+        elective: { cls: 'callout-danger', title: 'Purely Elective Surgery — Postpone Until Postpartum', desc: 'Elective procedures should be deferred until after delivery. <span class="badge b-guide">[GUIDELINE — ACOG CO 775 (2019, interim-updated 7 Aug 2026)]</span>' }
+      };
+      const tObj = timingMap[STATE.urgency];
+      document.getElementById('timingBox').innerHTML = `<div class="callout ${tObj.cls}"><strong>${tObj.title}:</strong> ${tObj.desc}</div>`;
+
+      // FHR Plan List
+      const fhrList = document.getElementById('fhrPlanList');
+      if (STATE.ga < 22) {
+        fhrList.innerHTML = `
+          <li><strong>Previable Gestation (${STATE.ga}w):</strong> Ascertain fetal heart rate by Doppler before and after the procedure <span class="badge b-guide">[GUIDELINE — ACOG CO 775]</span> <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025, Grade B]</span>.</li>
+          <li><strong>Facility &amp; Obstetric Involvement:</strong> Involve obstetric provider preoperatively; confirm no emergency cesarean intervention is planned at previable gestation.</li>
+        `;
+      } else {
+        fhrList.innerHTML = `
+          <li><strong>Periviable / Viable Gestation (${STATE.ga}w):</strong> Minimum monitoring is simultaneous electronic FHR and uterine contraction monitoring (tocometry) before and after surgery <span class="badge b-guide">[GUIDELINE — ACOG CO 775]</span> <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025, Grade B]</span>.</li>
+          <li><strong>Intraoperative FHR Monitoring:</strong> Offer continuous intraoperative FHR monitoring if fetus is viable, physically feasible, qualified interpreter is present, surgery can be safely interrupted, and mother consents to emergency cesarean <span class="badge b-uptodate">[UPTODATE — Oct 28, 2026]</span> (ESGO/INCIP 2025: intraoperative monitoring can be considered, Grade C <span class="badge b-guide">[GUIDELINE — ESGO/INCIP 2025]</span>).</li>
+          <li><strong>Postoperative Surveillance:</strong> A 2019 systematic review reported <strong>5% (2 of 41) needed urgent cesarean for non-reassuring FHR within 48h after non-obstetric surgery</strong> <span class="badge b-uptodate">[UPTODATE — Apr 1, 2026]</span>.</li>
+        `;
+      }
+
+      // Enoxaparin & SGD updates
+      const enoxStr = getEnoxaparinDose(STATE.tbw);
+      document.getElementById('enoxEgypt').textContent = enoxStr;
+      document.getElementById('enoxOpt').textContent = enoxStr;
+      const sgdSize = STATE.tbw < 50 ? "Size 3" : (STATE.tbw <= 70 ? "Size 4" : "Size 4 or 5");
+      document.getElementById('sgdEgypt').textContent = sgdSize;
+
+      // Render Specialty Card 3
+      const sp = SPECIALTIES[STATE.spec];
+      document.getElementById('specHeaderBadge').textContent = sp.title.split(':')[0];
+      document.getElementById('specCardBody').innerHTML = `
+        <h3 style="color:var(--primary); font-size:15.5px; margin-bottom:8px;">${sp.title}</h3>
+        <div class="callout">
+          <strong>Consolidated Archetype &amp; Subtype Evidence:</strong>
+          <ul class="clean-list" style="margin-top:6px;">
+            ${sp.subtypes.map(s => `<li>${s}</li>`).join('')}
+          </ul>
+        </div>
+        ${sp.conflictHtml || ''}
+        <div class="callout callout-teal" style="margin-top:10px;">
+          <strong>Regional Anesthesia &amp; Nerve Block Considerations:</strong>
+          <p style="margin-top:5px;">${sp.regional}</p>
+        </div>
+        <div class="dual-grid">
+          <div class="res-box res-egypt" data-mode="egypt">
+            <div class="res-title">Egypt Reality</div>
+            <ul class="clean-list">${sp.egypt.map(i => `<li>${i}</li>`).join('')}</ul>
+          </div>
+          <div class="res-box res-opt" data-mode="opt">
+            <div class="res-title">Optimal-Resource Setting</div>
+            <ul class="clean-list">${sp.opt.map(i => `<li>${i}</li>`).join('')}</ul>
+          </div>
+        </div>
+      `;
+
+      // Pre-check cardiac row when Group 5 is selected (non-scored checklist)
+      if (STATE.spec === 'grp5') {
+        document.getElementById('chkCardiac').checked = true;
+      }
+
+      applyDualVisibility();
+      updateDisposition();
+      updateCalculator(anthro);
+    }
+
+    function updateDisposition() {
+      const ids = ['chkCardiac', 'chkNeuro', 'chkHemorrhage', 'chkVaso', 'chkSepsis', 'chkVent', 'chkHypox', 'chkPreec', 'chkFhrPost'];
+      const checkedCount = ids.reduce((acc, id) => acc + (document.getElementById(id).checked ? 1 : 0), 0);
+      const banner = document.getElementById('icuBanner');
+
+      if (checkedCount > 0) {
+        banner.style.background = '#fef3c7';
+        banner.style.borderColor = '#d97706';
+        banner.style.color = '#92400e';
+        banner.innerHTML = `HIGH-ACUITY CHECKLIST: ${checkedCount} Clinical Consideration${checkedCount > 1 ? 's' : ''} Selected — Postoperative location depends on the patient, procedure complexity, and unit resources [UPTODATE — Apr 1, 2026]; ensure perinatal &amp; neonatal standby if viable.`;
+      } else {
+        banner.style.background = '#dcfce7';
+        banner.style.borderColor = '#16a34a';
+        banner.style.color = '#166534';
+        banner.innerHTML = 'POSTOPERATIVE RECOVERY: Standard PACU / Labor &amp; Delivery Recovery (0 High-Acuity Triggers Checked) — Maintain LUD &amp; Post-Op FHR/Tocometry Until Fully Awake [UPTODATE — Apr/Oct 2026].';
+      }
+    }
+
+    function updateCalculator(anthro) {
+      const tbw = STATE.tbw;
+      const ibw = anthro.ibw;
+      const lbw = anthro.lbw;
+      const isObese = anthro.bmi >= 30;
+
+      document.getElementById('calcHeaderSummary').textContent = `TBW ${tbw} kg \u2022 IBW ${ibw.toFixed(1)} kg \u2022 LBW ${lbw.toFixed(1)} kg`;
+
+      // Scalar-based drugs
+      const propWt = isObese ? lbw : tbw;
+      const propScalarLabel = isObese ? `LBW (${lbw.toFixed(1)} kg)` : `TBW (${tbw} kg)`;
+      const propofol = `${Math.round(propWt * 2)} mg IV (2 mg/kg ${propScalarLabel})`;
+
+      const succ = `${Math.round(tbw * 1)}–${Math.round(tbw * 1.5)} mg IV (1–1.5 mg/kg TBW)`;
+
+      const rocWt = isObese ? ibw : tbw;
+      const rocScalarLabel = isObese ? `IBW (${ibw.toFixed(1)} kg)` : `TBW (${tbw} kg)`;
+      const rocuronium = `${Math.round(rocWt * 0.6)} mg routine (0.6 mg/kg) / ${Math.round(rocWt * 1.2)} mg RSII (1.2 mg/kg ${rocScalarLabel})`;
+
+      const neoMin = Math.min(5, tbw * 0.03).toFixed(2);
+      const neoMax = Math.min(5, tbw * 0.07).toFixed(2);
+      const atroDose = (tbw * 0.015).toFixed(2);
+      const reversal = `Neostigmine ${neoMin}–${neoMax} mg IV (0.03–0.07 mg/kg, max 5 mg) + Atropine ~${atroDose} mg IV (~15 mcg/kg)`;
+
+      // Local Anesthetics — Hard adult FDA label caps
+      const bupiPlainCalc = Math.min(175, Math.round(ibw * 2));
+      const bupiEpiCalc = Math.min(225, Math.round(ibw * 2.5));
+      const bupiText = `Up to ${bupiPlainCalc} mg plain (cap 175 mg) / up to ${bupiEpiCalc} mg with epi (cap 225 mg; max 400 mg/24h)`;
+
+      const lidoPlainCalc = Math.min(300, Math.round(ibw * 4.5));
+      const lidoEpiCalc = Math.min(500, Math.round(ibw * 7));
+      const lidoText = `Up to ${lidoPlainCalc} mg plain (4.5 mg/kg, cap 300 mg) / up to ${lidoEpiCalc} mg with epi (7 mg/kg, cap 500 mg)`;
+
+      // Intralipid — ASRA LAST 2020 fixed 100 mL bolus >70 kg
+      let lipidText = '';
+      if (tbw <= 70) {
+        lipidText = `${Math.round(tbw * 1.5)} mL IV bolus (1.5 mL/kg) + ${(tbw * 0.25).toFixed(1)} mL/min infusion (max ${Math.round(tbw * 12)} mL)`;
+      } else {
+        lipidText = `Fixed 100 mL IV bolus (&gt;70 kg rule) + ~18 mL/min (200–250 mL over 15–20 min; max 12 mL/kg = ${Math.round(tbw * 12)} mL)`;
+      }
+
+      // Epinephrine context-specific
+      const epiLast = `Start &lt;${Math.round(tbw * 1)} mcg IV (&lt;1 mcg/kg) — NO routine 1 mg bolus`;
+
+      // Enoxaparin RCOG Sept 2026
+      const enox = getEnoxaparinDose(tbw);
+
+      // Vasopressors with exact mcg/kg/min -> mcg/min & mL/hr conversions
+      const phenylMcgMinLow = (tbw * 0.1).toFixed(1);
+      const phenylMcgMinHigh = Math.min(100, tbw * 1).toFixed(0);
+      const phenylMlHrLow = ((tbw * 0.1 * 60) / 100).toFixed(1);
+      const phenylMlHrHigh = ((Math.min(100, tbw * 1) * 60) / 100).toFixed(1);
+      const phenylText = `Bolus 50–100 mcg | Infusion 10–100 mcg/min (${phenylMcgMinLow}–${phenylMcgMinHigh} mcg/min = ${phenylMlHrLow}–${phenylMlHrHigh} mL/hr at 100 mcg/mL)`;
+
+      const norepiMcgMinStart = (tbw * 0.05).toFixed(2);
+      const norepiMlHrStart = ((tbw * 0.05 * 60) / 80).toFixed(1);
+      const norepiText = `Bolus 4–8 mcg | Start 0.05 mcg/kg/min = ${norepiMcgMinStart} mcg/min (${norepiMlHrStart} mL/hr at 4 mg/50 mL; range 1–20 mcg/min)`;
+
+      const items = [
+        { title: "Propofol Induction", val: propofol, note: "[UPTODATE — Oct 28, 2026 / Pharmacology] Calculated on LBW if BMI >=30 kg/m2." },
+        { title: "Succinylcholine RSII", val: succ, note: "[UPTODATE — Oct 28, 2026] Calculated on TBW; preferred over rocuronium due to sugammadex avoidance." },
+        { title: "Rocuronium (Alternative)", val: rocuronium, note: "[EXPERT OPINION / UNSOURCED] Calculated on Devine IBW in obesity; avoid routine Sugammadex (SOAP 2019)." },
+        { title: "Neostigmine + Atropine", val: reversal, note: "[UPTODATE — Oct 28, 2026 / Drug Label] Atropine paired with neostigmine rather than glycopyrrolate." },
+        { title: "Bupivacaine Adult Ceiling", val: bupiText, note: "[FDA LABEL MAXIMUM — Not a safe-dose guarantee, not pregnancy-specific] Pregnancy lowers LAST threshold." },
+        { title: "Lidocaine Adult Ceiling", val: lidoText, note: "[FDA LABEL MAXIMUM — Not a safe-dose guarantee, not pregnancy-specific] DailyMed / FDA 2024 label." },
+        { title: "20% Intralipid (LAST Rescue)", val: lipidText, note: "[GUIDELINE — ASRA LAST 2020] Fixed ~100 mL bolus over 70 kg; repeat bolus once or double infusion if unstable." },
+        { title: "Epinephrine — LAST Rescue", val: epiLast, note: "[GUIDELINE — ASRA LAST 2020] Smaller than normal arrest dose (<1 mcg/kg); avoid vasopressin." },
+        { title: "Epinephrine — Anaphylaxis & Arrest", val: "Anaphylaxis: 500 mcg (0.5 mg) IM q5min | Arrest: 1 mg IV q3–5min + LUD", note: "[GUIDELINE — ASCIA / OAA Feb 2024 QRH / AHA 2025 Adult ALS] Do NOT withhold IM epinephrine in pregnancy." },
+        { title: "Enoxaparin VTE Prophylaxis", val: enox, note: "[GUIDELINE — RCOG GTG 37a Sept 2026 Interim Statement] <100: 40; 100–129: 60; 130–169: 80; >=170: 0.6 mg/kg." },
+        { title: "Phenylephrine (100 mcg/mL)", val: phenylText, note: "[UPTODATE — Oct 28, 2026 Table 2] Standard 10 mg in 100 mL (100 mcg/mL) infusion conversion." },
+        { title: "Norepinephrine (80 mcg/mL)", val: norepiText, note: "[UPTODATE — Oct 28, 2026 Table 2] Standard 4 mg in 50 mL (80 mcg/mL) infusion conversion." }
+      ];
+
+      document.getElementById('calcGrid').innerHTML = items.map(it => `
+        <div class="calc-item">
+          <h4>${it.title}</h4>
+          <div class="calc-val">${it.val}</div>
+          <div class="calc-note">${it.note}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderDrugs(filter = '') {
+      const q = filter.trim().toLowerCase();
+      const filtered = DRUG_DATA.filter(d =>
+        d.name.toLowerCase().includes(q) ||
+        d.transfer.toLowerCase().includes(q) ||
+        d.note.toLowerCase().includes(q)
+      );
+      document.getElementById('drugTbody').innerHTML = filtered.map(d => `
+        <tr>
+          <td><strong>${d.name}</strong></td>
+          <td>${d.transfer}</td>
+          <td><span class="badge ${d.tier}">${d.tierLabel}</span></td>
+          <td>${d.note}</td>
+        </tr>
+      `).join('');
+    }
+
+    function filterDrugs() {
+      renderDrugs(document.getElementById('drugSearch').value);
+    }
+
+    function copyHandover() {
+      const anthro = computeAnthropometrics(STATE.tbw, STATE.ht);
+      const sp = SPECIALTIES[STATE.spec];
+      const disp = document.getElementById('icuBanner').textContent;
+      const text = [
+        "=== NON-OBSTETRIC SURGERY IN PREGNANCY — DEPARTMENTAL EDUCATIONAL REFERENCE (VERSION: 26 NOV 2026 • REVIEW: 26 NOV 2027) ===",
+        "GOVERNANCE DISCLAIMER: Educational & academic reference aid only — NOT a validated CDSS or local protocol. UpToDate-tagged items reflect commercial secondary practice ('our practice'), not formal society guidelines. Verify obesity LBW/IBW scalars and local formulary prior to use.",
+        `Gestational Age: ${STATE.ga} weeks (${getTrimesterText(STATE.ga)}) | TBW: ${STATE.tbw} kg | Height: ${STATE.ht} cm | BMI: ${anthro.bmi.toFixed(1)} kg/m2 | Devine IBW: ${anthro.ibw.toFixed(1)} kg | LBW (${anthro.lbwFormula}): ${anthro.lbw.toFixed(1)} kg`,
+        `Surgical Group: ${sp.title}`,
+        `Urgency: ${document.getElementById('urgencySelect').selectedOptions[0].text}`,
+        `LUD & Hemodynamics: ${STATE.ga >= 18 ? 'LUD REQUIRED (>=15 deg >20w per ESGO/INCIP; 15-30 deg from 18-20w per UpToDate)' : 'Supine OK (<18w; >=15 deg after 16w if twins)'} | Target MAP/SBP within +/-10% baseline (UpToDate) | EtCO2 30-32 mmHg (UpToDate)`,
+        `Aspiration & VTE: Famotidine 20 mg IV/PO + 30 mL Sodium Citrate (Ranitidine withdrawn per FDA Apr 2020) | Enoxaparin (RCOG Sept 2026): ${getEnoxaparinDose(STATE.tbw)}`,
+        `FHR Monitoring: ${STATE.ga < 22 ? 'Pre/Post Doppler FHR (ACOG CO 775 / ESGO-INCIP)' : 'Pre/Post CTG + Tocometry (+/- Intraop FHR)'}`,
+        `${disp}`
+      ].join('\n');
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Departmental educational handover note copied to clipboard!');
+      } catch (err) {
+        showToast('Unable to copy automatically — please use Print Reference.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    window.onload = function () {
+      renderDrugs();
+      updateAll();
+    };
+  </script>
+</body>
+</html>
